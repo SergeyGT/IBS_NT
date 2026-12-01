@@ -2568,7 +2568,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -2597,7 +2597,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -3027,7 +3027,61 @@ if (response.userId.toString() != expectedUserId) {
                 <collectionProp name="Arguments.arguments">
                   <elementProp name="" elementType="HTTPArgument">
                     <boolProp name="HTTPArgument.always_encode">false</boolProp>
-                    <stringProp name="Argument.value">{&quot;orderPaymentInformation&quot;:{&quot;Transaction_AccountNumber&quot;:&quot;843200971&quot;,&quot;Transaction_Currency&quot;:&quot;USD&quot;,&quot;Transaction_CustomerPhone&quot;:&quot;&quot;,&quot;Transaction_MasterCredit_CVVNumber&quot;:&quot;&quot;,&quot;Transaction_MasterCredit_CardNumber&quot;:&quot;4886&quot;,&quot;Transaction_MasterCredit_CustomerName&quot;:&quot;&quot;,&quot;Transaction_MasterCredit_ExpirationDate&quot;:&quot;122027&quot;,&quot;Transaction_PaymentMethod&quot;:&quot;SafePay&quot;,&quot;Transaction_ReferenceNumber&quot;:0,&quot;Transaction_SafePay_Password&quot;:&quot;Bank1&quot;,&quot;Transaction_SafePay_UserName&quot;:&quot;bank_sergey&quot;,&quot;Transaction_TransactionDate&quot;:&quot;1122026&quot;,&quot;Transaction_Type&quot;:&quot;PAYMENT&quot;},&quot;orderShippingInformation&quot;:{&quot;Shipping_Address_Address&quot;:&quot;&quot;,&quot;Shipping_Address_City&quot;:&quot;&quot;,&quot;Shipping_Address_CountryCode&quot;:40,&quot;Shipping_Address_CustomerName&quot;:&quot;u296147896469 &quot;,&quot;Shipping_Address_CustomerPhone&quot;:&quot;&quot;,&quot;Shipping_Address_PostalCode&quot;:&quot;&quot;,&quot;Shipping_Address_State&quot;:&quot;&quot;,&quot;Shipping_Cost&quot;:29.97,&quot;Shipping_NumberOfProducts&quot;:3,&quot;Shipping_TrackingNumber&quot;:0},&quot;purchasedProducts&quot;:[{&quot;hexColor&quot;:&quot;DD3A5B&quot;,&quot;productId&quot;:30,&quot;quantity&quot;:3,&quot;hasWarranty&quot;:false}]}</stringProp>
+                    <stringProp name="Argument.value">{&#xd;
+  &quot;orderPaymentInformation&quot;: {&#xd;
+    &quot;Transaction_AccountNumber&quot;: &quot;843200971&quot;,&#xd;
+    &quot;Transaction_Currency&quot;: &quot;USD&quot;,&#xd;
+    &quot;Transaction_CustomerPhone&quot;: &quot;&quot;,&#xd;
+    &quot;Transaction_MasterCredit_CVVNumber&quot;: &quot;&quot;,&#xd;
+    &quot;Transaction_MasterCredit_CardNumber&quot;: &quot;4886&quot;,&#xd;
+    &quot;Transaction_MasterCredit_CustomerName&quot;: &quot;&quot;,&#xd;
+    &quot;Transaction_MasterCredit_ExpirationDate&quot;: &quot;122027&quot;,&#xd;
+    &quot;Transaction_PaymentMethod&quot;: &quot;SafePay&quot;,&#xd;
+    &quot;Transaction_ReferenceNumber&quot;: 0,&#xd;
+    &quot;Transaction_SafePay_Password&quot;: &quot;Bank1&quot;,&#xd;
+    &quot;Transaction_SafePay_UserName&quot;: &quot;bank_sergey&quot;,&#xd;
+    &quot;Transaction_TransactionDate&quot;: &quot;1122026&quot;,&#xd;
+    &quot;Transaction_Type&quot;: &quot;PAYMENT&quot;&#xd;
+  },&#xd;
+  &quot;orderShippingInformation&quot;: {&#xd;
+    &quot;Shipping_Address_Address&quot;: &quot;&quot;,&#xd;
+    &quot;Shipping_Address_City&quot;: &quot;&quot;,&#xd;
+    &quot;Shipping_Address_CountryCode&quot;: 40,&#xd;
+    &quot;Shipping_Address_CustomerName&quot;: &quot;u296147896469 &quot;,&#xd;
+    &quot;Shipping_Address_CustomerPhone&quot;: &quot;&quot;,&#xd;
+    &quot;Shipping_Address_PostalCode&quot;: &quot;&quot;,&#xd;
+    &quot;Shipping_Address_State&quot;: &quot;&quot;,&#xd;
+    &quot;Shipping_Cost&quot;: 1915.79,&#xd;
+    &quot;Shipping_NumberOfProducts&quot;: 21,&#xd;
+    &quot;Shipping_TrackingNumber&quot;: 0&#xd;
+  },&#xd;
+  &quot;purchasedProducts&quot;: [&#xd;
+    {&#xd;
+      &quot;hexColor&quot;: &quot;DD3A5B&quot;,&#xd;
+      &quot;productId&quot;: 30,&#xd;
+      &quot;quantity&quot;: 7,&#xd;
+      &quot;hasWarranty&quot;: false&#xd;
+    },&#xd;
+    {&#xd;
+      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
+      &quot;productId&quot;: 27,&#xd;
+      &quot;quantity&quot;: 1,&#xd;
+      &quot;hasWarranty&quot;: false&#xd;
+    },&#xd;
+    {&#xd;
+      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
+      &quot;productId&quot;: 29,&#xd;
+      &quot;quantity&quot;: 3,&#xd;
+      &quot;hasWarranty&quot;: false&#xd;
+    },&#xd;
+    {&#xd;
+      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
+      &quot;productId&quot;: 15,&#xd;
+      &quot;quantity&quot;: 10,&#xd;
+      &quot;hasWarranty&quot;: false&#xd;
+    }&#xd;
+  ]&#xd;
+}</stringProp>
                     <stringProp name="Argument.metadata">=</stringProp>
                   </elementProp>
                 </collectionProp>
