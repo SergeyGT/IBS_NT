@@ -5,6 +5,8 @@
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -61,7 +63,7 @@
         <stringProp name="HTTPSampler.implementation"></stringProp>
       </ConfigTestElement>
       <hashTree/>
-      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager">
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
         <collectionProp name="CookieManager.cookies"/>
         <boolProp name="CookieManager.clearEachIteration">false</boolProp>
         <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
@@ -667,7 +669,7 @@ try {
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
           <boolProp name="ResultCollector.error_logging">false</boolProp>
           <objProp>
             <name>saveConfig</name>
@@ -716,7 +718,7 @@ try {
           <stringProp name="variableNames">username,email,password</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <RecordingController guiclass="RecordController" testclass="RecordingController" testname="UC02_Login"/>
+        <RecordingController guiclass="RecordController" testclass="RecordingController" testname="UC02_Login" enabled="true"/>
         <hashTree>
           <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_GoToLogin" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
@@ -779,7 +781,7 @@ try {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_GoToLogin-61">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_GoToLogin-61" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${portServer}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -844,7 +846,7 @@ try {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="LoginSuccessful">
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="LoginSuccessful" enabled="true">
                 <collectionProp name="Asserion.test_strings">
                   <stringProp name="-680679439">Login Successful</stringProp>
                 </collectionProp>
@@ -869,7 +871,7 @@ try {
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
           <boolProp name="ResultCollector.error_logging">false</boolProp>
           <objProp>
             <name>saveConfig</name>
@@ -906,7 +908,7 @@ try {
           <stringProp name="filename"></stringProp>
         </ResultCollector>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool" enabled="true">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="filename">C:/Users/serge/Documents/IBS_Final/users.csv</stringProp>
@@ -918,17 +920,17 @@ try {
           <stringProp name="variableNames">username,email,password</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC03_SearchProduct">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC03_SearchProduct" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_AddProduct">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_AddProduct" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-67">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-67" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${portServer}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -948,7 +950,7 @@ try {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -993,7 +995,7 @@ try {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="userIDExtrasctor">
+              <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="userIDExtrasctor" enabled="true">
                 <stringProp name="RegexExtractor.useHeaders">false</stringProp>
                 <stringProp name="RegexExtractor.refname">userId</stringProp>
                 <stringProp name="RegexExtractor.regex">ns2:userId&gt;(.*?)&lt;/ns2:userId&gt;</stringProp>
@@ -1037,7 +1039,7 @@ if (auth == null || auth.trim().isEmpty()) {
 vars.put(&apos;authorization&apos;, &apos;Basic &apos; + auth.trim())</stringProp>
               </JSR223PostProcessor>
               <hashTree/>
-              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="LoginSuccessful">
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="LoginSuccessful" enabled="true">
                 <collectionProp name="Asserion.test_strings">
                   <stringProp name="-680679439">Login Successful</stringProp>
                 </collectionProp>
@@ -1047,7 +1049,7 @@ vars.put(&apos;authorization&apos;, &apos;Basic &apos; + auth.trim())</stringPro
                 <intProp name="Assertion.test_type">2</intProp>
               </ResponseAssertion>
               <hashTree/>
-              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="CheckCorrectUserID">
+              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="CheckCorrectUserID" enabled="true">
                 <stringProp name="scriptLanguage">groovy</stringProp>
                 <stringProp name="parameters"></stringProp>
                 <stringProp name="filename"></stringProp>
@@ -1072,7 +1074,7 @@ if (!success.find()) {
               </JSR223PostProcessor>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-68">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-68" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1086,7 +1088,7 @@ if (!success.find()) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -1115,14 +1117,14 @@ if (!success.find()) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JMESPathExtractor guiclass="JMESPathExtractorGui" testclass="JMESPathExtractor" testname="JSON JMESPath Extractor">
+              <JMESPathExtractor guiclass="JMESPathExtractorGui" testclass="JMESPathExtractor" testname="JSON JMESPath Extractor" enabled="true">
                 <stringProp name="JMESExtractor.referenceName">cartSessionId</stringProp>
                 <stringProp name="JMESExtractor.jmesPathExpr">sessionId</stringProp>
                 <stringProp name="JMESExtractor.matchNumber"></stringProp>
                 <stringProp name="JMESExtractor.defaultValue">NOT_FOUND</stringProp>
               </JMESPathExtractor>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -1131,7 +1133,7 @@ if (!success.find()) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="CheckCorrrectCartID">
+              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="CheckCorrrectCartID" enabled="true">
                 <stringProp name="cacheKey">true</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -1154,7 +1156,7 @@ if (response.userId.toString() != expectedUserId) {
               </JSR223Assertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-69">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-69" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
@@ -1174,7 +1176,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -1211,7 +1213,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -1221,7 +1223,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-71">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-71" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1273,7 +1275,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-70">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-70" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1325,7 +1327,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-72">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-72" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1377,7 +1379,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-73">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-73" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1429,7 +1431,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-74">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-74" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1477,7 +1479,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-75">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-75" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1491,7 +1493,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Accept-Language" elementType="Header">
                     <stringProp name="Header.name">Accept-Language</stringProp>
@@ -1533,7 +1535,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-76">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-76" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1555,7 +1557,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -1600,7 +1602,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -1615,7 +1617,7 @@ if (response.userId.toString() != expectedUserId) {
       </hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="TG_Purchase">
         <intProp name="ThreadGroup.num_threads">10</intProp>
-        <intProp name="ThreadGroup.ramp_time">1</intProp>
+        <intProp name="ThreadGroup.ramp_time">2</intProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
         <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
@@ -1673,17 +1675,29 @@ if (response.userId.toString() != expectedUserId) {
           <stringProp name="variableNames">username,email,password</stringProp>
         </CSVDataSet>
         <hashTree/>
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="ProductsDataPool">
+          <stringProp name="filename">C:/Users/serge/Documents/IBS_Final/products.csv</stringProp>
+          <stringProp name="fileEncoding"></stringProp>
+          <stringProp name="variableNames">productId,hexColor,quantity</stringProp>
+          <boolProp name="ignoreFirstLine">false</boolProp>
+          <stringProp name="delimiter">,</stringProp>
+          <boolProp name="quotedData">false</boolProp>
+          <boolProp name="recycle">true</boolProp>
+          <boolProp name="stopThread">false</boolProp>
+          <stringProp name="shareMode">shareMode.all</stringProp>
+        </CSVDataSet>
+        <hashTree/>
         <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC04_Purchase">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchaseLogin">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchaseLogin" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-3">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_AddProduct-3" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${portServer}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1739,7 +1753,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-4">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-4" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${portServer}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1858,7 +1872,7 @@ vars.put(&apos;authorization&apos;, &apos;Basic &apos; + auth.trim())</stringPro
                 <intProp name="Assertion.test_type">2</intProp>
               </ResponseAssertion>
               <hashTree/>
-              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="CheckCorrectUserID">
+              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="CheckCorrectUserID" enabled="true">
                 <stringProp name="scriptLanguage">groovy</stringProp>
                 <stringProp name="parameters"></stringProp>
                 <stringProp name="filename"></stringProp>
@@ -1883,7 +1897,7 @@ if (!success.find()) {
               </JSR223PostProcessor>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-5">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-5" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1931,7 +1945,7 @@ if (!success.find()) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-6">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-6" enabled="true">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -1945,7 +1959,7 @@ if (!success.find()) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -1974,14 +1988,14 @@ if (!success.find()) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JMESPathExtractor guiclass="JMESPathExtractorGui" testclass="JMESPathExtractor" testname="JSON JMESPath Extractor">
+              <JMESPathExtractor guiclass="JMESPathExtractorGui" testclass="JMESPathExtractor" testname="JSON JMESPath Extractor" enabled="true">
                 <stringProp name="JMESExtractor.referenceName">cartSessionId</stringProp>
                 <stringProp name="JMESExtractor.jmesPathExpr">sessionId</stringProp>
                 <stringProp name="JMESExtractor.matchNumber"></stringProp>
                 <stringProp name="JMESExtractor.defaultValue">NOT_FOUND</stringProp>
               </JMESPathExtractor>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -1990,7 +2004,7 @@ if (!success.find()) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="CheckCorrrectCartID">
+              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="CheckCorrrectCartID" enabled="true">
                 <stringProp name="cacheKey">true</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -2014,7 +2028,7 @@ if (response.userId.toString() != expectedUserId) {
               <hashTree/>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_Purchase_Get_images">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_Purchase_Get_images" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -2071,7 +2085,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-7">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-7" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -2123,7 +2137,7 @@ if (response.userId.toString() != expectedUserId) {
               </HeaderManager>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-8">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-8" enabled="true">
               <stringProp name="HTTPSampler.domain">localhost</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
@@ -2176,7 +2190,7 @@ if (response.userId.toString() != expectedUserId) {
               <hashTree/>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchaseAddToCart">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchaseAddToCart" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -2185,7 +2199,7 @@ if (response.userId.toString() != expectedUserId) {
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
-              <stringProp name="HTTPSampler.path">/order/api/v1/carts/${userId}/product/30/color/DD3A5B?quantity=3</stringProp>
+              <stringProp name="HTTPSampler.path">/order/api/v1/carts/${userId}/product/${productId}/color/${hexColor}?quantity=${quantity}</stringProp>
               <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
               <stringProp name="HTTPSampler.method">OPTIONS</stringProp>
               <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -2241,7 +2255,7 @@ if (response.userId.toString() != expectedUserId) {
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
-              <stringProp name="HTTPSampler.path">/order/api/v1/carts/${userId}/product/30/color/DD3A5B?quantity=3</stringProp>
+              <stringProp name="HTTPSampler.path">/order/api/v1/carts/${userId}/product/${productId}/color/${hexColor}?quantity=${quantity}</stringProp>
               <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
               <stringProp name="HTTPSampler.method">POST</stringProp>
               <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -2259,7 +2273,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Referer" elementType="Header">
                     <stringProp name="Header.name">Referer</stringProp>
@@ -2300,7 +2314,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -2606,6 +2620,196 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
+              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="PrepareOrderData">
+                <stringProp name="scriptLanguage">groovy</stringProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="cacheKey">true</stringProp>
+                <stringProp name="script">import groovy.json.JsonSlurper
+import groovy.json.JsonOutput
+
+def response = prev.getResponseDataAsString()
+def cart = new JsonSlurper().parseText(response)
+
+def products = cart.productsInCart
+
+if (products == null || products.isEmpty()) {
+    throw new IllegalStateException(&quot;Cart is empty&quot;)
+}
+
+def purchasedProducts = []
+
+BigDecimal totalCost = BigDecimal.ZERO
+int totalQuantity = 0
+
+products.each { product -&gt;
+
+    if (product.exists != true) {
+        throw new IllegalStateException(
+            &quot;Product does not exist: ${product.productId}&quot;
+        )
+    }
+
+    int quantity = product.quantity as int
+    int inStock = product.color.inStock as int
+
+    if (quantity &lt;= 0 || quantity &gt; inStock) {
+        throw new IllegalStateException(
+            &quot;Invalid quantity for product ${product.productId}&quot;
+        )
+    }
+
+    purchasedProducts.add([
+        hexColor: product.color.code,
+        productId: product.productId,
+        quantity: quantity,
+        hasWarranty: product.hasWarranty == true
+    ])
+
+    BigDecimal price = new BigDecimal(product.price.toString())
+
+    totalCost = totalCost.add(
+        price.multiply(BigDecimal.valueOf(quantity))
+    )
+
+    totalQuantity += quantity
+}
+
+vars.put(
+    &quot;purchasedProductsJson&quot;,
+    JsonOutput.toJson(purchasedProducts)
+)
+
+vars.put(
+    &quot;shippingNumberOfProducts&quot;,
+    totalQuantity.toString()
+)
+
+vars.put(
+    &quot;shippingCost&quot;,
+    totalCost.setScale(2, BigDecimal.ROUND_HALF_UP).toPlainString()
+)
+
+log.info(&quot;Products: ${purchasedProducts.size()}&quot;)
+log.info(&quot;Total quantity: ${totalQuantity}&quot;)
+log.info(&quot;Total cost: ${vars.get(&apos;shippingCost&apos;)}&quot;)
+</stringProp>
+              </JSR223PostProcessor>
+              <hashTree/>
+              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="ValidateCart">
+                <stringProp name="scriptLanguage">groovy</stringProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="cacheKey">true</stringProp>
+                <stringProp name="script">import groovy.json.JsonSlurper
+
+def cart = new JsonSlurper().parseText(prev.getResponseDataAsString())
+
+def expectedUserId = vars.get(&apos;userId&apos;)
+
+if (cart.userId.toString() != expectedUserId) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Wrong cart owner: actual=${cart.userId}, expected=${expectedUserId}&quot;
+    )
+    return
+}
+
+def products = cart.productsInCart
+
+if (products == null || products.isEmpty()) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(&quot;Cart is empty&quot;)
+    return
+}
+
+BigDecimal total = BigDecimal.ZERO
+int totalQuantity = 0
+
+products.each { p -&gt;
+
+    int quantity = p.quantity as int
+    int inStock = p.color.inStock as int
+
+    if (p.exists != true) {
+        AssertionResult.setFailure(true)
+        AssertionResult.setFailureMessage(
+            &quot;Product ${p.productId} does not exist&quot;
+        )
+    }
+
+    if (quantity &lt;= 0) {
+        AssertionResult.setFailure(true)
+        AssertionResult.setFailureMessage(
+            &quot;Invalid quantity ${quantity} for product ${p.productId}&quot;
+        )
+    }
+
+    if (quantity &gt; inStock) {
+        AssertionResult.setFailure(true)
+        AssertionResult.setFailureMessage(
+            &quot;Quantity ${quantity} exceeds stock ${inStock} for product ${p.productId}&quot;
+        )
+    }
+
+    totalQuantity += quantity
+
+    BigDecimal price = new BigDecimal(p.price.toString())
+    total = total.add(price.multiply(BigDecimal.valueOf(quantity)))
+}
+
+if (totalQuantity &lt;= 0) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Total quantity is not positive: ${totalQuantity}&quot;
+    )
+}
+
+if (total &lt;= 0) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Cart total is not positive: ${total}&quot;
+    )
+}
+
+log.info(&quot;Cart validation OK: user=${expectedUserId}, products=${products.size()}, quantity=${totalQuantity}, total=${total}&quot;)</stringProp>
+              </JSR223Assertion>
+              <hashTree/>
+              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="Validate Order Data">
+                <stringProp name="scriptLanguage">groovy</stringProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="cacheKey">true</stringProp>
+                <stringProp name="script">def productsJson = vars.get(&apos;purchasedProductsJson&apos;)
+def numberOfProducts = vars.get(&apos;shippingNumberOfProducts&apos;)
+def cost = vars.get(&apos;shippingCost&apos;)
+
+if (productsJson == null || productsJson.trim().isEmpty()) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;purchasedProductsJson is empty&quot;
+    )
+}
+
+if (numberOfProducts == null || numberOfProducts.toInteger() &lt;= 0) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Shipping_NumberOfProducts is invalid: ${numberOfProducts}&quot;
+    )
+}
+
+if (cost == null || new BigDecimal(cost) &lt;= 0) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Shipping_Cost is invalid: ${cost}&quot;
+    )
+}
+
+log.info(
+    &quot;Order data validation OK: quantity=${numberOfProducts}, cost=${cost}&quot;
+)</stringProp>
+              </JSR223Assertion>
+              <hashTree/>
             </hashTree>
             <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="01_Purchase-17">
               <stringProp name="HTTPSampler.domain">${server}</stringProp>
@@ -2888,7 +3092,7 @@ if (response.userId.toString() != expectedUserId) {
               <hashTree/>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchasePaySafe">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_PurchasePaySafe" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -2907,7 +3111,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Accept-Language" elementType="Header">
                     <stringProp name="Header.name">Accept-Language</stringProp>
@@ -2963,7 +3167,7 @@ if (response.userId.toString() != expectedUserId) {
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Accept-Language" elementType="Header">
                     <stringProp name="Header.name">Accept-Language</stringProp>
@@ -3004,7 +3208,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -3051,36 +3255,11 @@ if (response.userId.toString() != expectedUserId) {
     &quot;Shipping_Address_CustomerPhone&quot;: &quot;&quot;,&#xd;
     &quot;Shipping_Address_PostalCode&quot;: &quot;&quot;,&#xd;
     &quot;Shipping_Address_State&quot;: &quot;&quot;,&#xd;
-    &quot;Shipping_Cost&quot;: 1915.79,&#xd;
-    &quot;Shipping_NumberOfProducts&quot;: 21,&#xd;
+    &quot;Shipping_Cost&quot;: ${shippingCost},&#xd;
+    &quot;Shipping_NumberOfProducts&quot;: ${shippingNumberOfProducts},&#xd;
     &quot;Shipping_TrackingNumber&quot;: 0&#xd;
   },&#xd;
-  &quot;purchasedProducts&quot;: [&#xd;
-    {&#xd;
-      &quot;hexColor&quot;: &quot;DD3A5B&quot;,&#xd;
-      &quot;productId&quot;: 30,&#xd;
-      &quot;quantity&quot;: 7,&#xd;
-      &quot;hasWarranty&quot;: false&#xd;
-    },&#xd;
-    {&#xd;
-      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
-      &quot;productId&quot;: 27,&#xd;
-      &quot;quantity&quot;: 1,&#xd;
-      &quot;hasWarranty&quot;: false&#xd;
-    },&#xd;
-    {&#xd;
-      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
-      &quot;productId&quot;: 29,&#xd;
-      &quot;quantity&quot;: 3,&#xd;
-      &quot;hasWarranty&quot;: false&#xd;
-    },&#xd;
-    {&#xd;
-      &quot;hexColor&quot;: &quot;414141&quot;,&#xd;
-      &quot;productId&quot;: 15,&#xd;
-      &quot;quantity&quot;: 10,&#xd;
-      &quot;hasWarranty&quot;: false&#xd;
-    }&#xd;
-  ]&#xd;
+  &quot;purchasedProducts&quot;: ${purchasedProductsJson}&#xd;
 }</stringProp>
                     <stringProp name="Argument.metadata">=</stringProp>
                   </elementProp>
@@ -3129,7 +3308,7 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+              <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
                 <collectionProp name="HeaderManager.headers">
                   <elementProp name="Authorization" elementType="Header">
                     <stringProp name="Header.name">Authorization</stringProp>
@@ -3138,11 +3317,147 @@ if (response.userId.toString() != expectedUserId) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
+              <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor">
+                <stringProp name="scriptLanguage">groovy</stringProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="cacheKey">true</stringProp>
+                <stringProp name="script">import groovy.json.JsonSlurper
+
+def body = prev.getResponseDataAsString()
+
+if (prev.getResponseCode() != &apos;200&apos;) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Order HTTP error: ${prev.getResponseCode()}&quot;
+    )
+    return
+}
+
+def result
+
+try {
+    result = new JsonSlurper().parseText(body)
+} catch (Exception e) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Invalid JSON response: ${body}&quot;
+    )
+    return
+}
+
+if (result.success != true) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Order success=false&quot;
+    )
+}
+
+if (result.code != &apos;Ok&apos;) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Unexpected order code: ${result.code}&quot;
+    )
+}
+
+if (result.orderNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;orderNumber is missing&quot;
+    )
+}
+
+if (result.paymentConfirmationNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;paymentConfirmationNumber is missing&quot;
+    )
+}
+
+if (result.trackingNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;trackingNumber is missing&quot;
+    )
+}</stringProp>
+              </JSR223PostProcessor>
+              <hashTree/>
+              <JSR223Assertion guiclass="TestBeanGUI" testclass="JSR223Assertion" testname="JSR223 Assertion — Validate Order Response">
+                <stringProp name="scriptLanguage">groovy</stringProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="cacheKey">true</stringProp>
+                <stringProp name="script">import groovy.json.JsonSlurper
+
+def body = prev.getResponseDataAsString()
+
+if (prev.getResponseCode() != &apos;200&apos;) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Order HTTP error: ${prev.getResponseCode()}&quot;
+    )
+    return
+}
+
+def result
+
+try {
+    result = new JsonSlurper().parseText(body)
+} catch (Exception e) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Invalid JSON response: ${body}&quot;
+    )
+    return
+}
+
+if (result.success != true) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Order success=false&quot;
+    )
+}
+
+if (result.code != &apos;Ok&apos;) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;Unexpected order code: ${result.code}&quot;
+    )
+}
+
+if (result.orderNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;orderNumber is missing&quot;
+    )
+}
+
+if (result.paymentConfirmationNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;paymentConfirmationNumber is missing&quot;
+    )
+}
+
+if (result.trackingNumber == null) {
+    AssertionResult.setFailure(true)
+    AssertionResult.setFailureMessage(
+        &quot;trackingNumber is missing&quot;
+    )
+}
+
+log.info(
+    &quot;Order successful: orderNumber=${result.orderNumber}, &quot; +
+    &quot;paymentConfirmationNumber=${result.paymentConfirmationNumber}, &quot; +
+    &quot;trackingNumber=${result.trackingNumber}&quot;
+)</stringProp>
+              </JSR223Assertion>
+              <hashTree/>
             </hashTree>
           </hashTree>
         </hashTree>
       </hashTree>
-      <ProxyControl guiclass="ProxyControlGui" testclass="ProxyControl" testname="HTTP(S) Test Script Recorder">
+      <ProxyControl guiclass="ProxyControlGui" testclass="ProxyControl" testname="HTTP(S) Test Script Recorder" enabled="true">
         <stringProp name="ProxyControlGui.port">8888</stringProp>
         <collectionProp name="ProxyControlGui.exclude_list">
           <stringProp name="1179605444">(?i).*\.(bmp|css|js|gif|ico|jpe?g|png|swf|eot|otf|ttf|mp4|woff|woff2)</stringProp>
