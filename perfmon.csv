@@ -1,145 +1,406 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
-1796243463071,64895,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243463071,24634,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243463071,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243464077,64885,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243464077,15947,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243464077,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243465088,64909,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243465088,19963,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243465088,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243466099,64886,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243466099,25319,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243466099,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243467102,64963,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243467102,27915,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243467102,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243468116,65070,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243468116,34038,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243468116,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243469122,64944,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243469122,34856,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243469122,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243470135,64957,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243470135,27438,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243470135,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243471146,64978,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243471146,28567,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243471146,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243472155,64997,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243472155,27918,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243472155,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243473166,65221,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243473166,29752,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243473166,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243474177,65090,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243474177,24300,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243474177,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243475186,65179,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243475186,21772,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243475186,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243476192,65200,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243476192,20786,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243476192,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243477199,65269,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243477199,20642,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243477199,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243478210,65406,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243478210,28926,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243478210,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243479215,65335,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243479215,19054,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243479215,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243480229,65412,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243480229,20613,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243480229,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243481239,65442,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243481239,15876,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243481240,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243482245,65412,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243482245,30977,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243482245,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243483253,65508,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243483253,42054,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243483253,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243484263,65430,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243484263,20928,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243484263,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243485268,65478,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243485268,33757,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243485268,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243486279,65483,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243486279,22242,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243486279,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243487289,65474,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243487289,22210,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243487289,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243488298,65567,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243488298,34795,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243488298,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243489303,65678,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243489303,25065,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243489303,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243490306,65548,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243490306,36943,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243490306,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243491314,65461,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243491314,30290,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243491314,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243492319,65463,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243492319,24768,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243492319,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243493328,65545,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243493328,32946,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243493328,1000,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243494336,65660,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243494336,22901,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243494336,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243495344,65724,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243495344,45460,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243495344,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243496353,65577,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243496353,25406,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243496353,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243497363,65637,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243497363,40582,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243497363,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243498363,65638,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243498363,26058,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243498363,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243499368,65689,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243499368,32522,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243499368,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243500373,65904,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243500373,40013,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243500373,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243501379,65776,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243501379,26003,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243501379,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243502387,65764,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243502387,35053,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243502387,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243503398,65746,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243503398,25374,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243503398,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243504406,65765,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243504406,20436,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243504406,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243505416,65870,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243505416,27812,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243505416,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243506422,65782,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243506422,26266,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243506422,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243507424,65832,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243507424,26130,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243507424,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243508431,65813,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243508431,26525,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243508431,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243509436,65858,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243509436,38749,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243509436,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
-1796243510439,65942,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
-1796243510439,20963,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
-1796243510439,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250266847,75091,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250266856,33098,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250266856,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250267856,75149,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250267856,97820,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250267856,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250268857,75228,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250268857,98232,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250268857,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250269857,75243,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250269858,97181,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250269858,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250270859,75280,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250270862,99113,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250270862,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250271863,75370,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250271863,96938,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250271863,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250272863,75425,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250272863,98455,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250272863,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250273863,74708,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250273863,96962,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250273863,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250274864,74791,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250274869,97956,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250274869,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250275869,74872,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250275869,94684,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250275869,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250276869,75005,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250276869,97593,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250276869,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250277870,75062,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250277870,94176,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250277870,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250278870,75127,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250278870,97381,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250278870,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250279870,75161,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250279870,97076,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250279870,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250280870,75188,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250280870,96546,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250280870,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250281870,75256,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250281870,95549,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250281870,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250282871,75292,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250282871,98830,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250282871,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250283871,75414,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250283871,98323,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250283871,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250284871,74829,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250284871,98101,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250284871,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250285871,74913,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250285871,98591,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250285871,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250286872,75087,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250286872,97416,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250286872,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250287872,75104,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250287884,98856,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250287884,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250288884,75206,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250288884,98739,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250288884,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250289884,75185,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250289884,98840,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250289884,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250290886,75243,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250290887,99621,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250290887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250291887,75311,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250291887,98297,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250291887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250292887,74950,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250292887,98749,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250292887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250293887,74409,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250293887,98191,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250293887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250294887,73374,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250294887,99106,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250294887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250295887,73425,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250295887,97599,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250295887,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250296888,73579,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250296888,98481,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250296888,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250297888,73632,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250297888,98698,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250297888,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250298889,73709,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250298889,97987,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250298889,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250299889,73701,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250299889,97683,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250299889,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250300889,73777,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250300889,93962,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250300889,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250301890,73807,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250301890,99091,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250301890,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250302890,73861,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250302890,96403,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250302890,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250303890,73964,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250303890,97235,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250303890,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250304890,74059,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250304890,97073,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250304890,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250305890,73518,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250305890,96348,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250305890,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250306891,73682,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250306891,97966,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250306891,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250307891,73713,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250307891,95678,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250307891,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250308891,73766,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250308891,97857,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250308891,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250309891,73690,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250309891,97194,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250309891,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250310892,73790,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250310892,95804,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250310892,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250311893,73784,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250311893,97711,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250311893,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250312893,73829,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250312893,94347,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250312893,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250313894,73937,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250313904,97850,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250313904,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250314904,73981,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250314904,97938,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250314904,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250315904,74095,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250315904,97674,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250315904,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250316904,73661,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250316904,97121,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250316904,3000,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250317905,73764,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250317905,96282,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250317905,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250318905,73807,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250318905,97207,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250318905,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250319907,73813,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250319908,98974,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250319908,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250320908,73900,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250320908,98614,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250320908,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250321908,73903,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250321908,98069,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250321908,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250322909,73942,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250322909,97420,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250322909,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250323909,74040,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250323909,98593,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250323909,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250324910,74031,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250324910,99346,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250324910,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250325910,74068,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250325910,97836,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250325910,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250326911,74294,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250326911,98096,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250326911,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250327911,74368,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250327911,97671,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250327911,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250328911,73755,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250328911,98845,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250328911,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250329911,73722,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250329911,98107,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250329911,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250330911,73704,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250330911,98455,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250330911,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250331912,73758,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250331912,98732,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250331912,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250332912,73855,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250332912,97972,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250332912,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250333912,73940,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250333912,99356,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250333912,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250334913,74008,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250334913,97172,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250334913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250335913,74136,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250335913,97598,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250335913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250336913,74313,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250336913,97537,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250336913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250337913,74389,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250337913,97982,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250337913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250338913,74438,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250338913,97211,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250338913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250339913,73756,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250339913,97987,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250339913,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250340914,73803,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250340915,97080,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250340915,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250341922,73837,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250341922,97067,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250341922,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250342926,73899,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250342926,96115,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250342926,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250343938,74007,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250343938,97505,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250343938,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250344947,74093,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250344947,97798,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250344947,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250345952,74185,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250345952,96238,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250345952,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250346952,74411,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250346952,97319,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250346952,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250347956,74520,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250347956,97592,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250347956,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250348964,74633,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250348964,97978,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250348964,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250349970,73960,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250349970,98207,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250349970,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250350976,73976,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250350976,97289,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250350976,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250351979,74002,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250351979,97936,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250351979,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250352989,74062,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250352989,98472,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250352989,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250353997,74164,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250353997,98977,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250353997,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250355006,74238,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250355006,97233,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250355006,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250356017,74287,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250356017,98872,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250356017,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250357024,74481,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250357024,98964,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250357024,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250358027,74562,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250358027,99618,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250358027,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250359036,74510,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250359036,99363,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250359036,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250360045,74516,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250360045,98595,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250360045,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250361051,74549,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250361051,98720,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250361051,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250362060,73948,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250362061,97544,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250362061,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250363064,73479,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250363064,98606,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250363064,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250364067,72512,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250364067,98724,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250364067,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250365068,71772,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250365068,98846,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250365068,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250366076,71827,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250366076,98213,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250366076,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250367081,72070,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250367081,98611,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250367081,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250368089,72099,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250368089,98437,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250368089,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250369092,72112,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250369092,97319,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250369092,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250370094,72211,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250370094,97107,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250370094,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250371104,72237,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250371104,97322,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250371104,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250372109,72384,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250372109,95958,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250372109,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250373117,71816,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250373117,97338,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250373117,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250374120,71730,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250374120,95546,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250374120,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250375131,71808,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250375131,98100,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250375131,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250376138,71853,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250376138,95423,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250376138,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250377145,72102,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250377145,98742,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250377145,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250378159,72147,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250378159,98463,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250378159,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250379160,72152,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250379160,97956,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250379160,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250380169,72302,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250380169,99083,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250380169,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250381181,72354,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250381181,99121,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250381181,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250382185,72444,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250382185,96489,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250382185,6000,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250383191,72496,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250383191,97692,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250383191,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250384199,72570,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250384199,98975,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250384199,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250385207,71960,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250385207,96463,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250385207,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250386214,72036,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250386214,98860,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250386214,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250387220,72180,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250387220,96715,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250387220,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250388229,72252,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250388229,98179,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250388229,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250389238,72261,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250389238,98237,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250389238,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250390240,72351,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250390241,98315,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250390241,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250391248,72387,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250391248,98726,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250391248,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250392257,72490,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250392257,97050,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250392257,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250393263,72542,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250393263,97096,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250393263,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250394267,72017,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250394267,99089,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250394267,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250395271,72068,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250395271,98481,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250395271,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250396279,72214,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250396279,98481,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250396279,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250397287,72268,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250397287,98185,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250397287,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250398295,72407,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250398295,97979,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250398295,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250399299,72368,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250399299,98595,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250399299,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250400307,72480,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250400307,98215,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250400307,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0
+1796250401315,72524,localhost Memory,,,,,true,,0,0,0,0,null,0,0,0
+1796250401334,97357,localhost CPU,,,,,true,,0,0,0,0,null,0,0,0
+1796250401334,0,localhost Disks I/O,,,,,true,,0,0,0,0,null,0,0,0

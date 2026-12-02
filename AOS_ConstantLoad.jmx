@@ -5,6 +5,8 @@
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
@@ -657,9 +659,9 @@ try {
         </hashTree>
       </hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="TG_Login">
-        <intProp name="ThreadGroup.num_threads">25</intProp>
-        <intProp name="ThreadGroup.ramp_time">1</intProp>
-        <longProp name="ThreadGroup.duration">240</longProp>
+        <intProp name="ThreadGroup.num_threads">30</intProp>
+        <intProp name="ThreadGroup.ramp_time">10</intProp>
+        <longProp name="ThreadGroup.duration">180</longProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
         <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
@@ -706,39 +708,7 @@ try {
           <stringProp name="filename"></stringProp>
         </ResultCollector>
         <hashTree/>
-        <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Flow Control Action">
-          <intProp name="ActionProcessor.action">1</intProp>
-          <intProp name="ActionProcessor.target">0</intProp>
-          <stringProp name="ActionProcessor.duration">0</stringProp>
-        </TestAction>
-        <hashTree>
-          <kg.apc.jmeter.timers.VariableThroughputTimer guiclass="kg.apc.jmeter.timers.VariableThroughputTimerGui" testclass="kg.apc.jmeter.timers.VariableThroughputTimer" testname="jp@gc - Throughput Shaping Timer">
-            <collectionProp name="load_profile">
-              <collectionProp name="85585252">
-                <stringProp name="57">9</stringProp>
-                <stringProp name="57">9</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="-297839292">
-                <stringProp name="1569">12</stringProp>
-                <stringProp name="1569">12</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="-296955420">
-                <stringProp name="1572">15</stringProp>
-                <stringProp name="1572">15</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="-296842332">
-                <stringProp name="1575">18</stringProp>
-                <stringProp name="1575">18</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-            </collectionProp>
-          </kg.apc.jmeter.timers.VariableThroughputTimer>
-          <hashTree/>
-        </hashTree>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool" enabled="true">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="filename">C:/Users/serge/Documents/IBS_Final/users.csv</stringProp>
@@ -750,7 +720,23 @@ try {
           <stringProp name="variableNames">username,email,password</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <RecordingController guiclass="RecordController" testclass="RecordingController" testname="UC02_Login"/>
+        <TestAction guiclass="TestActionGui" testclass="TestAction" testname="Flow Control Action">
+          <intProp name="ActionProcessor.action">1</intProp>
+          <intProp name="ActionProcessor.target">0</intProp>
+          <stringProp name="ActionProcessor.duration">0</stringProp>
+        </TestAction>
+        <hashTree>
+          <ConstantThroughputTimer guiclass="TestBeanGUI" testclass="ConstantThroughputTimer" testname="Constant Throughput Timer">
+            <doubleProp>
+              <name>throughput</name>
+              <value>1200.0</value>
+              <savedValue>0.0</savedValue>
+            </doubleProp>
+            <intProp name="calcMode">2</intProp>
+          </ConstantThroughputTimer>
+          <hashTree/>
+        </hashTree>
+        <RecordingController guiclass="RecordController" testclass="RecordingController" testname="UC02_Login" enabled="true"/>
         <hashTree>
           <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="01_GoToLogin" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
@@ -893,9 +879,9 @@ try {
         </hashTree>
       </hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="TG_SearchProductAndAddToCart">
-        <intProp name="ThreadGroup.num_threads">50</intProp>
-        <intProp name="ThreadGroup.ramp_time">1</intProp>
-        <longProp name="ThreadGroup.duration">240</longProp>
+        <intProp name="ThreadGroup.num_threads">40</intProp>
+        <intProp name="ThreadGroup.ramp_time">10</intProp>
+        <longProp name="ThreadGroup.duration">180</longProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
         <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
@@ -960,33 +946,17 @@ try {
           <stringProp name="ActionProcessor.duration">0</stringProp>
         </TestAction>
         <hashTree>
-          <kg.apc.jmeter.timers.VariableThroughputTimer guiclass="kg.apc.jmeter.timers.VariableThroughputTimerGui" testclass="kg.apc.jmeter.timers.VariableThroughputTimer" testname="jp@gc - Throughput Shaping Timer">
-            <collectionProp name="load_profile">
-              <collectionProp name="1677924">
-                <stringProp name="1572">15</stringProp>
-                <stringProp name="1572">15</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="1703716">
-                <stringProp name="1598">20</stringProp>
-                <stringProp name="1598">20</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="1708676">
-                <stringProp name="1603">25</stringProp>
-                <stringProp name="1603">25</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="1734468">
-                <stringProp name="1629">30</stringProp>
-                <stringProp name="1629">30</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-            </collectionProp>
-          </kg.apc.jmeter.timers.VariableThroughputTimer>
+          <ConstantThroughputTimer guiclass="TestBeanGUI" testclass="ConstantThroughputTimer" testname="Constant Throughput Timer">
+            <doubleProp>
+              <name>throughput</name>
+              <value>900.0</value>
+              <savedValue>0.0</savedValue>
+            </doubleProp>
+            <intProp name="calcMode">0</intProp>
+          </ConstantThroughputTimer>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC03_SearchProduct">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC03_SearchProduct" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
@@ -1678,9 +1648,9 @@ if (response.userId.toString() != expectedUserId) {
         </hashTree>
       </hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="TG_Purchase">
-        <intProp name="ThreadGroup.num_threads">25</intProp>
-        <intProp name="ThreadGroup.ramp_time">1</intProp>
-        <longProp name="ThreadGroup.duration">240</longProp>
+        <intProp name="ThreadGroup.num_threads">20</intProp>
+        <intProp name="ThreadGroup.ramp_time">10</intProp>
+        <longProp name="ThreadGroup.duration">180</longProp>
         <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
         <boolProp name="ThreadGroup.scheduler">true</boolProp>
         <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
@@ -1727,7 +1697,7 @@ if (response.userId.toString() != expectedUserId) {
           <stringProp name="filename"></stringProp>
         </ResultCollector>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="UsersDataPool" enabled="true">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="filename">C:/Users/serge/Documents/IBS_Final/users.csv</stringProp>
@@ -1739,7 +1709,7 @@ if (response.userId.toString() != expectedUserId) {
           <stringProp name="variableNames">username,email,password</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="ProductsDataPool">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="ProductsDataPool" enabled="true">
           <stringProp name="filename">C:/Users/serge/Documents/IBS_Final/products.csv</stringProp>
           <stringProp name="fileEncoding"></stringProp>
           <stringProp name="variableNames">productId,hexColor,quantity</stringProp>
@@ -1757,33 +1727,17 @@ if (response.userId.toString() != expectedUserId) {
           <stringProp name="ActionProcessor.duration">0</stringProp>
         </TestAction>
         <hashTree>
-          <kg.apc.jmeter.timers.VariableThroughputTimer guiclass="kg.apc.jmeter.timers.VariableThroughputTimerGui" testclass="kg.apc.jmeter.timers.VariableThroughputTimer" testname="jp@gc - Throughput Shaping Timer">
-            <collectionProp name="load_profile">
-              <collectionProp name="85472164">
-                <stringProp name="54">6</stringProp>
-                <stringProp name="54">6</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="85547556">
-                <stringProp name="56">8</stringProp>
-                <stringProp name="56">8</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="-297914684">
-                <stringProp name="1567">10</stringProp>
-                <stringProp name="1567">10</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-              <collectionProp name="-297839292">
-                <stringProp name="1569">12</stringProp>
-                <stringProp name="1569">12</stringProp>
-                <stringProp name="60">60</stringProp>
-              </collectionProp>
-            </collectionProp>
-          </kg.apc.jmeter.timers.VariableThroughputTimer>
+          <ConstantThroughputTimer guiclass="TestBeanGUI" testclass="ConstantThroughputTimer" testname="Constant Throughput Timer">
+            <doubleProp>
+              <name>throughput</name>
+              <value>300.0</value>
+              <savedValue>0.0</savedValue>
+            </doubleProp>
+            <intProp name="calcMode">0</intProp>
+          </ConstantThroughputTimer>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC04_Purchase">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="UC04_Purchase" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
@@ -3603,7 +3557,7 @@ if (result.paymentConfirmationNumber == null) {
         <stringProp name="filename">C:\Users\serge\Documents\IBS_Final\aggregateRepost.csv</stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report">
+      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report" enabled="true">
         <boolProp name="ResultCollector.error_logging">true</boolProp>
         <objProp>
           <name>saveConfig</name>

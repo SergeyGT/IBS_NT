@@ -1,276 +1,666 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
-1796243462684,47706,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-25,,false,,2593,0,25,100,null,0,0,0
-1796243462684,47706,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-25,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461725,48666,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-1,,false,,2593,0,25,100,null,0,0,0
-1796243461726,48665,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-1,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243461813,48579,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-3,,false,,2593,0,25,100,null,0,0,0
-1796243461813,48579,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-3,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462004,48389,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-8,,false,,2593,0,22,97,null,0,0,0
-1796243462004,48389,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-8,text,false,,2593,0,23,98,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463526,46868,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-23,,false,,2593,0,22,97,null,0,0,0
-1796243463526,46868,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-23,text,false,,2593,0,22,97,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463908,46487,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-17,,false,,2593,0,20,95,null,0,0,0
-1796243463908,46487,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-17,text,false,,2593,0,20,95,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461858,48537,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-4,,false,,2593,0,19,94,null,0,0,0
-1796243461858,48537,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-4,text,false,,2593,0,19,94,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461923,48473,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-6,,false,,2593,0,18,93,null,0,0,0
-1796243461923,48473,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-6,text,false,,2593,0,18,93,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463908,46489,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-24,,false,,2593,0,17,92,null,0,0,0
-1796243463908,46489,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-24,text,false,,2593,0,17,92,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463181,47216,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-19,,false,,2593,0,16,91,null,0,0,0
-1796243463181,47216,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-19,text,false,,2593,0,16,91,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463526,46872,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-10,,false,,2593,0,15,90,null,0,0,0
-1796243463526,46872,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-10,text,false,,2593,0,15,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462484,47914,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-20,,false,,2593,0,14,89,null,0,0,0
-1796243462484,47914,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-20,text,false,,2593,0,14,89,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463908,46491,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-15,,false,,2593,0,13,88,null,0,0,0
-1796243463908,46491,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-15,text,false,,2593,0,13,88,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461883,48516,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-5,,false,,2593,0,12,87,null,0,0,0
-1796243461883,48516,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-5,text,false,,2593,0,12,87,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462903,47497,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-12,,false,,2593,0,11,86,null,0,0,0
-1796243462904,47496,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-12,text,false,,2593,0,11,86,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462564,47837,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-22,,false,,2593,0,10,85,null,0,0,0
-1796243462564,47837,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-22,text,false,,2593,0,10,85,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462244,48157,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-14,,false,,2593,0,9,84,null,0,0,0
-1796243462245,48156,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-14,text,false,,2593,0,9,84,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461767,48635,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-2,,false,,2593,0,8,83,null,0,0,0
-1796243461767,48635,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-2,text,false,,2593,0,8,83,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461964,48438,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-7,,false,,2593,0,7,82,null,0,0,0
-1796243461964,48438,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-7,text,false,,2593,0,7,82,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462124,48281,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-11,,false,,2593,0,6,81,null,0,0,0
-1796243462124,48281,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-11,text,false,,2593,0,6,81,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243462347,48058,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-9,,false,,2593,0,5,80,null,0,0,0
-1796243462347,48058,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-9,text,false,,2593,0,5,80,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463526,46879,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-21,,false,,2593,0,4,79,null,0,0,0
-1796243463526,46879,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-21,text,false,,2593,0,4,79,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463908,46497,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-13,,false,,2593,0,3,78,null,0,0,0
-1796243463181,47224,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-18,,false,,2593,0,3,78,null,0,0,0
-1796243463908,46497,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-13,text,false,,2593,0,3,78,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463181,47224,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-18,text,false,,2593,0,3,78,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462903,47503,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-16,,false,,2593,0,1,76,null,0,0,0
-1796243462904,47502,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-16,text,false,,2593,0,1,76,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243465724,44691,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,2675,0,25,75,null,0,0,0
-1796243465724,44691,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,2675,0,25,75,null,0,0,0
-1796243465725,44690,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-9,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461861,48555,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-4,,false,,2675,0,25,75,null,0,0,0
-1796243461861,48555,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-4,,false,,2675,0,25,75,null,0,0,0
-1796243461861,48555,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-4,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462700,47717,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-25,,false,,2675,0,25,75,null,0,0,0
-1796243462700,47717,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-25,,false,,2675,0,25,75,null,0,0,0
-1796243462701,47716,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-25,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461940,48477,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,2675,0,22,72,null,0,0,0
-1796243461940,48477,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,2675,0,22,72,null,0,0,0
-1796243461941,48476,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-6,text,false,,2675,0,22,72,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243464375,46041,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-22,,false,,2675,0,21,71,null,0,0,0
-1796243464375,46041,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-22,,false,,2675,0,21,71,null,0,0,0
-1796243464375,46041,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-22,text,false,,2675,0,21,71,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463262,47156,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,2675,0,20,70,null,0,0,0
-1796243465724,44693,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,2675,0,20,70,null,0,0,0
-1796243463262,47156,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,2675,0,20,70,null,0,0,0
-1796243465724,44693,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,2675,0,20,70,null,0,0,0
-1796243463263,47155,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-15,text,false,,2675,0,20,70,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243465725,44692,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-11,text,false,,2675,0,20,70,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463716,46703,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-17,,false,,2675,0,18,68,null,0,0,0
-1796243463716,46703,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-17,,false,,2675,0,18,68,null,0,0,0
-1796243463717,46702,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-17,text,false,,2675,0,18,68,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243462848,47571,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,2675,0,18,68,null,0,0,0
-1796243462848,47571,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,2675,0,18,68,null,0,0,0
-1796243462849,47570,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-7,text,false,,2675,0,18,68,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243462180,48239,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,2675,0,16,66,null,0,0,0
-1796243462180,48239,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,2675,0,16,66,null,0,0,0
-1796243462181,48238,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-12,text,false,,2675,0,16,66,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463262,47158,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,2675,0,15,65,null,0,0,0
-1796243463262,47158,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,2675,0,15,65,null,0,0,0
-1796243463263,47157,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-14,text,false,,2675,0,15,65,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463716,46704,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-19,,false,,2675,0,14,64,null,0,0,0
-1796243463716,46704,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-19,,false,,2675,0,14,64,null,0,0,0
-1796243463717,46703,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-19,text,false,,2675,0,14,64,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461902,48518,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,2675,0,13,63,null,0,0,0
-1796243461902,48518,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,2675,0,13,63,null,0,0,0
-1796243461902,48518,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-5,text,false,,2675,0,13,63,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464375,46044,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-23,,false,,2675,0,12,62,null,0,0,0
-1796243464375,46044,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-23,,false,,2675,0,12,62,null,0,0,0
-1796243464375,46044,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-23,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243465212,45208,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-24,,false,,2675,0,12,62,null,0,0,0
-1796243465212,45208,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-24,,false,,2675,0,12,62,null,0,0,0
-1796243465213,45207,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-24,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461781,48641,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-2,,false,,2675,0,12,62,null,0,0,0
-1796243461781,48641,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-2,,false,,2675,0,12,62,null,0,0,0
-1796243461781,48641,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-2,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243465027,45394,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,2675,0,9,59,null,0,0,0
-1796243465027,45394,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,2675,0,9,59,null,0,0,0
-1796243465027,45394,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-13,text,false,,2675,0,9,59,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243462340,48082,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-16,,false,,2675,0,8,58,null,0,0,0
-1796243462340,48082,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-16,,false,,2675,0,8,58,null,0,0,0
-1796243462341,48081,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-16,text,false,,2675,0,8,58,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243465724,44697,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,2675,0,7,57,null,0,0,0
-1796243465724,44697,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,2675,0,7,57,null,0,0,0
-1796243465725,44696,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-10,text,false,,2675,0,7,57,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461741,48682,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,2675,0,6,56,null,0,0,0
-1796243461741,48682,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,2675,0,6,56,null,0,0,0
-1796243461741,48682,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-1,text,false,,2675,0,7,57,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243464375,46047,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-21,,false,,2675,0,5,55,null,0,0,0
-1796243464375,46047,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-21,,false,,2675,0,5,55,null,0,0,0
-1796243464375,46047,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-21,text,false,,2675,0,5,55,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462502,47921,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,2675,0,4,54,null,0,0,0
-1796243462502,47921,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,2675,0,4,54,null,0,0,0
-1796243462502,47921,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-20,text,false,,2675,0,4,54,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462021,48403,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-8,,false,,2675,0,3,53,null,0,0,0
-1796243462021,48403,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-8,,false,,2675,0,3,53,null,0,0,0
-1796243462021,48403,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-8,text,false,,2675,0,3,53,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463716,46708,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,2675,0,2,52,null,0,0,0
-1796243463716,46708,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,2675,0,2,52,null,0,0,0
-1796243463717,46707,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-18,text,false,,2675,0,2,52,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461820,48604,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,2675,0,1,51,null,0,0,0
-1796243461820,48604,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,2675,0,1,51,null,0,0,0
-1796243461821,48603,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-3,text,false,,2675,0,1,51,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461868,48548,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,2675,0,50,50,null,0,0,0
-1796243461868,48548,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,2675,0,50,50,null,0,0,0
-1796243461868,48548,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-8,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243464480,45933,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,2675,0,50,50,null,0,0,0
-1796243464480,45933,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,2675,0,50,50,null,0,0,0
-1796243464481,45932,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-23,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462408,48005,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,2675,0,48,48,null,0,0,0
-1796243462408,48005,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,2675,0,48,48,null,0,0,0
-1796243462408,48005,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-35,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461728,48683,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,2675,0,47,47,null,0,0,0
-1796243461728,48683,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,2675,0,47,47,null,0,0,0
-1796243461728,48683,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-1,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462548,47861,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-42,,false,,2675,0,46,46,null,0,0,0
-1796243462548,47861,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-42,,false,,2675,0,46,46,null,0,0,0
-1796243462548,47861,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-42,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243464480,45929,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-43,,false,,2675,0,45,45,null,0,0,0
-1796243464480,45929,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-43,,false,,2675,0,45,45,null,0,0,0
-1796243464481,45928,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-43,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464480,45929,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,2675,0,44,44,null,0,0,0
-1796243464480,45929,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,2675,0,44,44,null,0,0,0
-1796243464481,45928,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-26,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463937,46472,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-47,,false,,2675,0,43,43,null,0,0,0
-1796243463937,46472,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-47,,false,,2675,0,43,43,null,0,0,0
-1796243463938,46471,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-47,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463937,46477,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-45,,false,,2675,0,42,42,null,0,0,0
-1796243463937,46477,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-45,,false,,2675,0,42,42,null,0,0,0
-1796243463938,46476,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-45,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461928,48485,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,2675,0,41,41,null,0,0,0
-1796243461928,48485,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,2675,0,41,41,null,0,0,0
-1796243461929,48484,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-11,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461808,48601,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,2675,0,40,40,null,0,0,0
-1796243461808,48601,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,2675,0,40,40,null,0,0,0
-1796243461809,48600,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-5,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461828,48582,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,2675,0,39,39,null,0,0,0
-1796243461828,48582,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,2675,0,39,39,null,0,0,0
-1796243461828,48582,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-6,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462201,48213,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,2675,0,38,38,null,0,0,0
-1796243462201,48213,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,2675,0,38,38,null,0,0,0
-1796243462202,48212,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-16,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462147,48261,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,2675,0,37,37,null,0,0,0
-1796243462147,48261,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,2675,0,37,37,null,0,0,0
-1796243462148,48260,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-22,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464288,46118,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,2675,0,36,36,null,0,0,0
-1796243464288,46118,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,2675,0,36,36,null,0,0,0
-1796243464288,46118,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-31,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461768,48648,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,2675,0,35,35,null,0,0,0
-1796243461768,48648,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,2675,0,35,35,null,0,0,0
-1796243461769,48647,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-3,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243463343,47067,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,2675,0,34,34,null,0,0,0
-1796243463343,47067,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,2675,0,34,34,null,0,0,0
-1796243463343,47067,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-37,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461748,48665,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,2675,0,33,33,null,0,0,0
-1796243461748,48665,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,2675,0,33,33,null,0,0,0
-1796243461748,48665,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-2,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
-1796243463343,47068,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,2675,0,32,32,null,0,0,0
-1796243463343,47068,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,2675,0,32,32,null,0,0,0
-1796243463343,47068,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-36,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464288,46126,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-49,,false,,2675,0,31,31,null,0,0,0
-1796243464288,46126,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-49,,false,,2675,0,31,31,null,0,0,0
-1796243464288,46126,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-49,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463621,46791,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,2675,0,30,30,null,0,0,0
-1796243463621,46791,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,2675,0,30,30,null,0,0,0
-1796243463622,46790,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-24,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464288,46126,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,2675,0,30,30,null,0,0,0
-1796243464288,46126,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,2675,0,30,30,null,0,0,0
-1796243464288,46126,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-34,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461968,48442,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,2675,0,29,29,null,0,0,0
-1796243461968,48442,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,2675,0,29,29,null,0,0,0
-1796243461968,48442,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-13,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462848,47561,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,2675,0,27,27,null,0,0,0
-1796243462848,47561,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,2675,0,27,27,null,0,0,0
-1796243462849,47560,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-20,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243461987,48421,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,2675,0,26,26,null,0,0,0
-1796243461987,48421,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,2675,0,26,26,null,0,0,0
-1796243461988,48420,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-14,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462007,48401,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,2675,0,25,25,null,0,0,0
-1796243462007,48401,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,2675,0,25,25,null,0,0,0
-1796243462007,48401,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-15,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464288,46118,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-50,,false,,2675,0,24,24,null,0,0,0
-1796243464288,46118,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-50,,false,,2675,0,24,24,null,0,0,0
-1796243464288,46118,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-50,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462468,47944,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,2675,0,23,23,null,0,0,0
-1796243462468,47944,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,2675,0,23,23,null,0,0,0
-1796243462468,47944,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-38,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463937,46471,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-46,,false,,2675,0,23,23,null,0,0,0
-1796243463937,46471,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-46,,false,,2675,0,23,23,null,0,0,0
-1796243463938,46470,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-46,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243464288,46125,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,2675,0,21,21,null,0,0,0
-1796243464288,46125,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,2675,0,21,21,null,0,0,0
-1796243464288,46125,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-29,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461788,48627,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,2675,0,21,21,null,0,0,0
-1796243461788,48627,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,2675,0,21,21,null,0,0,0
-1796243461788,48627,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-4,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243463343,47069,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,2675,0,21,21,null,0,0,0
-1796243463343,47069,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,2675,0,21,21,null,0,0,0
-1796243463343,47069,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-17,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461847,48560,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,2675,0,18,18,null,0,0,0
-1796243461847,48560,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,2675,0,18,18,null,0,0,0
-1796243461848,48559,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-7,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243463937,46475,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-44,,false,,2675,0,17,17,null,0,0,0
-1796243463937,46475,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-44,,false,,2675,0,17,17,null,0,0,0
-1796243463938,46474,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-44,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462067,48344,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,2675,0,16,16,null,0,0,0
-1796243462067,48344,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,2675,0,16,16,null,0,0,0
-1796243462068,48343,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-18,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462268,48147,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,2675,0,15,15,null,0,0,0
-1796243462268,48147,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,2675,0,15,15,null,0,0,0
-1796243462268,48147,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-28,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463149,47264,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,2675,0,15,15,null,0,0,0
-1796243463149,47264,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,2675,0,15,15,null,0,0,0
-1796243463149,47264,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-21,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462848,47559,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,2675,0,13,13,null,0,0,0
-1796243462848,47559,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,2675,0,13,13,null,0,0,0
-1796243462849,47558,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-27,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243463042,47371,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,2675,0,12,12,null,0,0,0
-1796243463042,47371,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,2675,0,12,12,null,0,0,0
-1796243463042,47371,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-30,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463621,46785,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,2675,0,11,11,null,0,0,0
-1796243463621,46785,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,2675,0,11,11,null,0,0,0
-1796243463622,46784,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-40,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463149,47266,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,2675,0,11,11,null,0,0,0
-1796243463149,47266,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,2675,0,11,11,null,0,0,0
-1796243463149,47266,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-33,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461907,48504,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,2675,0,9,9,null,0,0,0
-1796243461907,48504,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,2675,0,9,9,null,0,0,0
-1796243461908,48503,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-10,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243462347,48067,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,2675,0,8,8,null,0,0,0
-1796243462347,48067,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,2675,0,8,8,null,0,0,0
-1796243462347,48067,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-32,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463621,46786,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,2675,0,8,8,null,0,0,0
-1796243463621,46786,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,2675,0,8,8,null,0,0,0
-1796243463622,46785,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-39,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461888,48518,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,2675,0,8,8,null,0,0,0
-1796243461888,48518,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,2675,0,8,8,null,0,0,0
-1796243461889,48517,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-9,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
-1796243462668,47744,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-48,,false,,2675,0,7,7,null,0,0,0
-1796243462668,47744,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-48,,false,,2675,0,7,7,null,0,0,0
-1796243462668,47744,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-48,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243462603,47812,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,2675,0,4,4,null,0,0,0
-1796243462603,47812,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,2675,0,4,4,null,0,0,0
-1796243462603,47812,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-19,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243461947,48463,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,2675,0,4,4,null,0,0,0
-1796243461947,48463,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,2675,0,4,4,null,0,0,0
-1796243461947,48463,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-12,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463937,46475,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,2675,0,3,3,null,0,0,0
-1796243463937,46475,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,2675,0,3,3,null,0,0,0
-1796243463938,46474,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-25,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
-1796243463621,46788,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-41,,false,,2675,0,3,3,null,0,0,0
-1796243463621,46788,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-41,,false,,2675,0,3,3,null,0,0,0
-1796243463622,46787,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-41,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796250294300,6522,UC03_SearchProduct,500,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-6,,false,,102049,5326,40,90,null,0,2,0
+1796250294300,6522,01_AddProduct,500,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-6,,false,,102049,5326,40,90,null,0,2,0
+1796250294300,135,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-6,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,135,0,0
+1796250294436,1580,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-6,text,true,,811,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/505933199,1580,0,0
+1796250296017,2493,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-6,text,true,,555,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/505933199,2493,0,0
+1796250298509,8,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-6,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,8,0,0
+1796250298517,6,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-6,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,6,0,0
+1796250298523,4,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-6,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,4,0,0
+1796250298527,3,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-6,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,3,0,0
+1796250298530,3,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-6,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,3,0,0
+1796250298533,4,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-6,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/505933199/product/30/color/DD3A5B?quantity=1,4,0,0
+1796250298537,2286,01_AddProduct-76,500,,TG_SearchProductAndAddToCart 2-6,text,false,,344,692,40,90,http://192.168.1.64:8080/order/api/v1/carts/505933199/product/30/color/DD3A5B?quantity=1,2286,0,0
+1796250308244,7717,UC03_SearchProduct,500,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-4,,false,,102045,5312,40,90,null,0,2,0
+1796250308244,7717,01_AddProduct,500,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-4,,false,,102045,5312,40,90,null,0,2,0
+1796250308244,182,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-4,text,true,,1475,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,182,0,0
+1796250308427,2992,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-4,text,true,,812,483,40,90,http://192.168.1.64:8080/order/api/v1/carts/679317671,2992,0,0
+1796250311420,2575,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-4,text,true,,557,702,40,90,http://192.168.1.64:8080/order/api/v1/carts/679317671,2575,0,0
+1796250313995,10,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-4,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,10,0,0
+1796250314005,13,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-4,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,12,0,0
+1796250314018,5,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-4,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,5,0,0
+1796250314023,10,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-4,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,0
+1796250314033,6,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-4,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,6,0,0
+1796250314039,15,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-4,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/679317671/product/30/color/DD3A5B?quantity=1,15,0,0
+1796250314054,1909,01_AddProduct-76,500,,TG_SearchProductAndAddToCart 2-4,text,false,,344,688,40,90,http://192.168.1.64:8080/order/api/v1/carts/679317671/product/30/color/DD3A5B?quantity=1,1909,0,0
+1796250335433,6862,UC03_SearchProduct,500,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-1,,false,,102051,5326,40,90,null,0,3,0
+1796250335433,6862,01_AddProduct,500,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-1,,false,,102051,5326,40,90,null,0,3,0
+1796250335434,174,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-1,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,174,0,0
+1796250335608,1305,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-1,text,true,,810,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/616718934,1305,0,0
+1796250336914,2934,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-1,text,true,,557,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/616718934,2934,0,0
+1796250339848,5,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-1,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,5,0,0
+1796250339853,2,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-1,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,2,0,0
+1796250339856,5,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-1,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,5,0,0
+1796250339861,8,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-1,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,0
+1796250339869,8,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-1,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,7,0,0
+1796250339877,11,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-1,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/616718934/product/30/color/DD3A5B?quantity=1,11,0,0
+1796250339888,2410,01_AddProduct-76,500,,TG_SearchProductAndAddToCart 2-1,text,false,,345,692,40,90,http://192.168.1.64:8080/order/api/v1/carts/616718934/product/30/color/DD3A5B?quantity=1,2410,0,0
+1796250343849,6604,UC03_SearchProduct,500,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-17,,false,,102276,5326,40,90,null,0,6,2
+1796250343849,6604,01_AddProduct,500,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-17,,false,,102276,5326,40,90,null,0,6,2
+1796250343849,127,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-17,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,127,0,0
+1796250343977,916,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-17,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,916,0,0
+1796250344894,2491,01_AddProduct-69,500,,TG_SearchProductAndAddToCart 2-17,text,false,,328,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,2491,0,0
+1796250347385,4,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-17,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,4,0,0
+1796250347389,6,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-17,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,5,0,0
+1796250347395,2,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-17,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,2,0,0
+1796250347397,2,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-17,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,2,0,0
+1796250347400,5,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-17,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,5,0,0
+1796250347407,5,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-17,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959/product/30/color/DD3A5B?quantity=1,5,0,2
+1796250347413,3046,01_AddProduct-76,200,,TG_SearchProductAndAddToCart 2-17,text,true,,797,692,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959/product/30/color/DD3A5B?quantity=1,3046,0,0
+1796250373279,7511,UC03_SearchProduct,500,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-37,,false,,102298,5326,40,90,null,0,1,1
+1796250373279,7511,01_AddProduct,500,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-37,,false,,102298,5326,40,90,null,0,1,1
+1796250373279,145,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-37,text,true,,1481,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,145,0,0
+1796250373424,2843,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-37,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/218830166,2843,0,0
+1796250376267,743,01_AddProduct-69,500,,TG_SearchProductAndAddToCart 2-37,text,false,,328,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/218830166,743,0,0
+1796250377010,16,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-37,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,16,0,0
+1796250377027,9,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-37,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,8,0,0
+1796250377036,10,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-37,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,10,0,0
+1796250377046,19,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-37,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,18,0,0
+1796250377065,26,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-37,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,26,0,0
+1796250377091,23,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-37,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/218830166/product/30/color/DD3A5B?quantity=1,23,0,1
+1796250377114,3677,01_AddProduct-76,201,,TG_SearchProductAndAddToCart 2-37,text,true,,818,692,40,90,http://192.168.1.64:8080/order/api/v1/carts/218830166/product/30/color/DD3A5B?quantity=1,3677,0,0
+1796250376828,9175,UC03_SearchProduct,401,"Number of samples in transaction : 1, number of failing samples : 1",TG_SearchProductAndAddToCart 2-20,,false,,102220,5326,40,90,null,0,2,0
+1796250376828,9175,01_AddProduct,401,"Number of samples in transaction : 10, number of failing samples : 1",TG_SearchProductAndAddToCart 2-20,,false,,102220,5326,40,90,null,0,2,0
+1796250376828,187,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-20,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,187,0,0
+1796250377016,3368,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-20,text,true,,811,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350,3368,0,0
+1796250380383,3105,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-20,text,true,,557,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350,3105,0,0
+1796250383488,5,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-20,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,5,0,0
+1796250383493,3,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-20,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,2,0,0
+1796250383496,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-20,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250383499,4,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-20,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250383503,6,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-20,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,6,0,0
+1796250383510,4,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-20,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350/product/30/color/DD3A5B?quantity=1,4,0,0
+1796250383514,2490,01_AddProduct-76,401,,TG_SearchProductAndAddToCart 2-20,text,false,,513,692,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350/product/30/color/DD3A5B?quantity=1,2490,0,0
+1796250402115,76,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-29,,false,,3153,522,30,90,null,0,0,0
+1796250402115,5,01_GoToLogin-60,200,,TG_Login 1-29,,true,,560,522,30,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,5,0,0
+1796250402121,70,01_GoToLogin-61,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-29,text,false,Test failed: text expected to contain /Login Successful/,2593,0,30,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796250402085,109,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-19,,false,,3153,522,16,76,null,0,0,0
+1796250402085,1,01_GoToLogin-60,200,,TG_Login 1-19,,true,,560,522,30,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,1,0,0
+1796250402086,108,01_GoToLogin-61,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-19,text,false,Test failed: text expected to contain /Login Successful/,2593,0,16,76,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796250402123,75,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-11,,false,,3153,522,3,63,null,0,0,0
+1796250402123,1,01_GoToLogin-60,200,,TG_Login 1-11,,true,,560,522,30,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,1,0,0
+1796250402124,74,01_GoToLogin-61,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-11,text,false,Test failed: text expected to contain /Login Successful/,2593,0,3,63,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796250402134,65,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-22,,false,,3153,522,1,61,null,0,0,0
+1796250402134,5,01_GoToLogin-60,200,,TG_Login 1-22,,true,,560,522,30,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,5,0,0
+1796250402139,60,01_GoToLogin-61,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-22,text,false,Test failed: text expected to contain /Login Successful/,2593,0,1,61,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796250395312,6887,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,104385,4634,40,60,null,0,0,0
+1796250395312,6887,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,104385,4634,40,60,null,0,0,0
+1796250395312,152,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-7,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,152,0,3
+1796250395465,2988,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-7,text,true,,816,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/571316806,2988,0,0
+1796250398455,3196,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-7,text,true,,555,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/571316806,3196,0,0
+1796250401652,7,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-7,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,7,0,0
+1796250401659,12,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-7,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,8,0,0
+1796250401671,6,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-7,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,6,0,0
+1796250401677,10,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-7,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,10,0,0
+1796250401687,6,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-7,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,6,0,0
+1796250401693,4,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-7,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/571316806/product/30/color/DD3A5B?quantity=1,4,0,0
+1796250401698,502,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-7,text,false,,2675,0,40,60,http://192.168.1.64:8080/order/api/v1/carts/571316806/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250394290,7909,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,104381,4634,40,60,null,0,0,0
+1796250394290,7909,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,104381,4634,40,60,null,0,0,0
+1796250394290,212,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-33,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,212,0,0
+1796250394502,1523,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-33,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,1523,0,2
+1796250396025,3705,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-33,text,true,,555,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,3705,0,0
+1796250399731,11,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-33,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,11,0,0
+1796250399742,15,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-33,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,15,0,0
+1796250399758,10,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-33,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,10,0,0
+1796250399768,16,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-33,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,14,0,0
+1796250399784,9,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-33,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,9,0,0
+1796250399794,5,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-33,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959/product/30/color/DD3A5B?quantity=1,5,0,0
+1796250399799,2401,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-33,text,false,,2675,0,40,60,http://192.168.1.64:8080/order/api/v1/carts/418038959/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250397937,4264,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,4974,1508,38,58,null,0,0,0
+1796250397937,4264,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,4974,1508,38,58,null,0,0,0
+1796250397937,113,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-8,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,113,0,0
+1796250398050,2043,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-8,text,true,,817,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/451006215,2043,0,0
+1796250400093,2108,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-8,text,false,,2675,0,38,58,http://192.168.1.64:8080/order/api/v1/carts/451006215,0,0,0
+1796250398684,3518,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,4972,1508,38,58,null,0,0,0
+1796250398684,3518,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,4972,1508,38,58,null,0,0,0
+1796250398684,285,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-12,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,285,0,0
+1796250398969,3062,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-12,text,true,,815,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/884950305,3062,0,0
+1796250402031,171,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-12,text,false,,2675,0,38,58,http://192.168.1.64:8080/order/api/v1/carts/884950305,0,0,0
+1796250399245,2957,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,4971,1508,36,56,null,0,0,0
+1796250399245,2957,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,4971,1508,36,56,null,0,0,0
+1796250399245,121,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-39,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,121,0,2
+1796250399366,1943,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-39,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350,1943,0,2
+1796250401310,892,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-39,text,false,,2675,0,36,56,http://192.168.1.64:8080/order/api/v1/carts/620214350,0,0,0
+1796250395541,6661,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,104381,4634,36,56,null,0,0,0
+1796250395541,6661,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,104381,4634,36,56,null,0,0,0
+1796250395541,163,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-25,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,163,0,1
+1796250395704,1406,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-25,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/864548148,1406,0,2
+1796250397110,3299,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-25,text,true,,555,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/864548148,3299,0,0
+1796250400410,7,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-25,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,6,0,2
+1796250400417,5,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-25,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,5,0,0
+1796250400423,2,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-25,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,2,0,0
+1796250400425,4,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-25,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250400429,5,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-25,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,3,0,0
+1796250400434,6,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-25,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/864548148/product/30/color/DD3A5B?quantity=1,6,0,0
+1796250400440,1763,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-25,text,false,,2675,0,36,56,http://192.168.1.64:8080/order/api/v1/carts/864548148/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250399966,2235,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,4157,1021,36,56,null,0,0,0
+1796250399966,2235,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,4157,1021,36,56,null,0,0,0
+1796250399966,118,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-10,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,118,0,3
+1796250400084,2117,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-10,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,38,58,http://192.168.1.64:8080/order/api/v1/carts/967902075,0,0,0
+1796250398381,3822,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,4971,1508,35,55,null,0,0,0
+1796250398381,3822,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,4971,1508,35,55,null,0,0,0
+1796250398381,296,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-22,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,296,0,2
+1796250398678,3141,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-22,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/288927625,3141,0,0
+1796250401820,383,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-22,text,false,,2675,0,35,55,http://192.168.1.64:8080/order/api/v1/carts/288927625,0,0,0
+1796250395989,6214,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,104385,4634,32,52,null,0,0,0
+1796250395989,6214,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,104385,4634,32,52,null,0,0,0
+1796250395989,67,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-2,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,67,0,2
+1796250396057,3516,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-2,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/138346570,3516,0,0
+1796250399574,1689,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-2,text,true,,557,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/138346570,1689,0,0
+1796250401263,10,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-2,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,9,0,2
+1796250401273,12,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-2,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,12,0,0
+1796250401285,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-2,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250401289,10,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-2,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250401299,5,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-2,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,5,0,0
+1796250401304,5,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-2,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/138346570/product/30/color/DD3A5B?quantity=1,5,0,0
+1796250401309,895,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-2,text,false,,2675,0,32,52,http://192.168.1.64:8080/order/api/v1/carts/138346570/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250401048,1156,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,4972,1508,32,52,null,0,0,0
+1796250401048,1156,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,4972,1508,32,52,null,0,0,0
+1796250401048,162,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-9,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,162,0,0
+1796250401210,406,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-9,text,true,,815,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/571316806,406,0,0
+1796250401617,587,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-9,text,false,,2675,0,32,52,http://192.168.1.64:8080/order/api/v1/carts/571316806,0,0,0
+1796250398258,3946,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,4968,1508,30,50,null,0,0,0
+1796250398258,3946,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,4968,1508,30,50,null,0,0,0
+1796250398258,139,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-11,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,139,0,0
+1796250398397,3128,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-11,text,true,,811,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/172922620,3128,0,0
+1796250401526,678,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-11,text,false,,2675,0,30,50,http://192.168.1.64:8080/order/api/v1/carts/172922620,0,0,0
+1796250395230,6974,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,104375,4624,29,49,null,0,0,0
+1796250395230,6974,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,104375,4624,29,49,null,0,0,0
+1796250395230,108,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-31,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,108,0,0
+1796250395339,3168,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-31,text,true,,812,483,40,90,http://192.168.1.64:8080/order/api/v1/carts/541210465,3168,0,0
+1796250398509,3390,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-31,text,true,,555,702,40,90,http://192.168.1.64:8080/order/api/v1/carts/541210465,3390,0,2
+1796250401899,10,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-31,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,10,0,2
+1796250401909,4,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-31,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,4,0,0
+1796250401914,4,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-31,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,4,0,0
+1796250401918,10,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-31,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,0
+1796250401929,3,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-31,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,3,0,0
+1796250401933,4,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-31,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/541210465/product/30/color/DD3A5B?quantity=1,4,0,0
+1796250401937,268,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-31,text,false,,2675,0,29,49,http://192.168.1.64:8080/order/api/v1/carts/541210465/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250401246,957,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,4157,1021,29,49,null,0,0,0
+1796250401246,957,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,4157,1021,29,49,null,0,0,0
+1796250401246,133,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-23,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,133,0,3
+1796250401379,824,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-23,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,32,52,http://192.168.1.64:8080/order/api/v1/carts/124897831,0,0,0
+1796250399867,2336,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,4157,1021,29,49,null,0,0,0
+1796250399867,2336,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,4157,1021,29,49,null,0,0,0
+1796250399867,185,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-5,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,185,0,3
+1796250400052,2151,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-5,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,33,53,http://192.168.1.64:8080/order/api/v1/carts/329073085,0,0,0
+1796250400353,1851,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,4157,1021,26,46,null,0,0,0
+1796250400353,1851,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,4157,1021,26,46,null,0,0,0
+1796250400353,138,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-36,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,138,0,2
+1796250400492,1712,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-36,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,30,50,http://192.168.1.64:8080/order/api/v1/carts/318772388,0,0,0
+1796250394437,7769,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,104382,4634,25,45,null,0,0,0
+1796250394437,7769,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,104382,4634,25,45,null,0,0,0
+1796250394437,200,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-15,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,200,0,2
+1796250394637,2905,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-15,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/854875600,2905,0,0
+1796250397544,3246,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-15,text,true,,556,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/854875600,3246,0,0
+1796250400790,10,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-15,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,10,0,2
+1796250400800,4,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-15,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,4,0,0
+1796250400804,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-15,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250400807,4,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-15,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,3,0,0
+1796250400812,1,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-15,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,1,0,0
+1796250400814,3,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-15,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/854875600/product/30/color/DD3A5B?quantity=1,3,0,0
+1796250400818,1389,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-15,text,false,,2675,0,25,45,http://192.168.1.64:8080/order/api/v1/carts/854875600/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250400353,1852,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,4157,1021,24,44,null,0,0,0
+1796250400353,1852,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,4157,1021,24,44,null,0,0,0
+1796250400353,144,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-20,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,144,0,2
+1796250400497,1708,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-20,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,29,49,http://192.168.1.64:8080/order/api/v1/carts/616718934,0,0,0
+1796250400893,1315,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,4971,1508,23,43,null,0,0,0
+1796250400893,1315,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,4971,1508,23,43,null,0,0,0
+1796250400893,97,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-32,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,97,0,3
+1796250400991,1139,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-32,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/620214350,1139,0,0
+1796250402130,78,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-32,text,false,,2675,0,23,43,http://192.168.1.64:8080/order/api/v1/carts/620214350,0,0,0
+1796250399721,2484,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,4157,1021,23,43,null,0,0,0
+1796250399721,2484,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,4157,1021,23,43,null,0,0,0
+1796250399721,163,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-19,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,163,0,2
+1796250399884,2321,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-19,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,27,47,http://192.168.1.64:8080/order/api/v1/carts/161374793,0,0,0
+1796250395888,6320,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,4971,1508,22,42,null,0,0,0
+1796250395888,6320,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,4971,1508,22,42,null,0,0,0
+1796250395888,78,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-14,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,78,0,2
+1796250395967,3418,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-14,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/284412178,3418,0,0
+1796250399387,2822,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-14,text,false,,2675,0,22,42,http://192.168.1.64:8080/order/api/v1/carts/284412178,0,0,0
+1796250401515,691,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,4157,1021,20,40,null,0,0,0
+1796250401515,691,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,4157,1021,20,40,null,0,0,0
+1796250401515,103,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-17,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,103,0,2
+1796250401618,588,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-17,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,25,45,http://192.168.1.64:8080/order/api/v1/carts/511219140,0,0,0
+1796250399669,2541,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,4970,1508,19,39,null,0,0,0
+1796250399669,2541,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,4970,1508,19,39,null,0,0,0
+1796250399669,168,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-35,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,168,0,3
+1796250399838,856,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-35,text,true,,813,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/795121958,856,0,2
+1796250400694,1516,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-35,text,false,,2675,0,20,40,http://192.168.1.64:8080/order/api/v1/carts/795121958,0,0,0
+1796250394778,7431,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,104354,4634,19,39,null,0,0,0
+1796250394778,7431,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,104354,4634,19,39,null,0,0,0
+1796250394778,162,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-27,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,162,0,0
+1796250394940,550,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-27,text,true,,785,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/318772388,550,0,2
+1796250395491,3598,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-27,text,true,,555,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/318772388,3597,0,0
+1796250399090,16,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-27,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,9,0,0
+1796250399106,5,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-27,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,5,0,0
+1796250399111,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-27,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250399114,29,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-27,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,29,0,0
+1796250399143,29,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-27,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,6,0,0
+1796250399172,15,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-27,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/318772388/product/30/color/DD3A5B?quantity=1,15,0,0
+1796250399188,3022,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-27,text,false,,2675,0,19,39,http://192.168.1.64:8080/order/api/v1/carts/318772388/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250401960,249,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,4157,1021,18,38,null,0,0,0
+1796250401960,249,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,4157,1021,18,38,null,0,0,0
+1796250401960,88,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-28,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,88,0,3
+1796250402048,161,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-28,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,40,http://192.168.1.64:8080/order/api/v1/carts/142034892,0,0,0
+1796250397112,5097,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,4936,1502,18,38,null,0,0,0
+1796250397112,5097,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,4936,1502,18,38,null,0,0,0
+1796250397112,146,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-26,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,146,0,1
+1796250397258,2870,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-26,text,true,,785,483,40,90,http://192.168.1.64:8080/order/api/v1/carts/301125253,2870,0,2
+1796250400130,2080,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-26,text,false,,2675,0,18,38,http://192.168.1.64:8080/order/api/v1/carts/301125253,0,0,0
+1796250398961,3250,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,4966,1502,15,35,null,0,0,0
+1796250398961,3250,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,4966,1502,15,35,null,0,0,0
+1796250398961,138,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-30,text,true,,1478,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,138,0,3
+1796250399099,2976,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-30,text,true,,813,483,40,90,http://192.168.1.64:8080/order/api/v1/carts/143568492,2976,0,0
+1796250402075,136,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-30,text,false,,2675,0,15,35,http://192.168.1.64:8080/order/api/v1/carts/143568492,0,0,0
+1796250399575,2636,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,4943,1508,14,34,null,0,0,0
+1796250399575,2636,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,4943,1508,14,34,null,0,0,0
+1796250399575,170,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-37,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,170,0,1
+1796250399746,1070,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-37,text,true,,786,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/864548148,1070,0,0
+1796250400816,1395,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-37,text,false,,2675,0,14,34,http://192.168.1.64:8080/order/api/v1/carts/864548148,0,0,0
+1796250395595,6615,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,4941,1508,13,33,null,0,0,0
+1796250395595,6615,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,4941,1508,13,33,null,0,0,0
+1796250395595,115,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-6,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,115,0,0
+1796250395711,3293,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-6,text,true,,784,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/124897831,3293,0,0
+1796250399005,3206,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-6,text,false,,2675,0,13,33,http://192.168.1.64:8080/order/api/v1/carts/124897831,0,0,0
+1796250397878,4334,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,4971,1508,12,32,null,0,0,0
+1796250397878,4334,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,4971,1508,12,32,null,0,0,0
+1796250397878,138,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-1,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,138,0,0
+1796250398017,3210,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-1,text,true,,814,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/343829654,3210,0,0
+1796250401227,985,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-1,text,false,,2675,0,12,32,http://192.168.1.64:8080/order/api/v1/carts/343829654,0,0,0
+1796250400608,1603,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,4151,1019,12,32,null,0,0,0
+1796250400608,1603,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,4151,1019,12,32,null,0,0,0
+1796250400608,165,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-4,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,165,0,3
+1796250400774,1437,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-4,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,14,34,http://192.168.1.64:8080/order/api/v1/carts/236506813,0,0,0
+1796250396589,5623,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,4967,1508,10,30,null,0,0,0
+1796250396589,5623,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,4967,1508,10,30,null,0,0,0
+1796250396589,128,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-21,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,128,0,2
+1796250396718,3189,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-21,text,true,,810,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/794338288,3189,0,0
+1796250399908,2305,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-21,text,false,,2675,0,10,30,http://192.168.1.64:8080/order/api/v1/carts/794338288,0,0,0
+1796250396326,5886,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,104382,4634,10,30,null,0,0,0
+1796250396326,5886,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,104382,4634,10,30,null,0,0,0
+1796250396326,205,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-38,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,205,0,0
+1796250396531,3234,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-38,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/288927625,3234,0,1
+1796250399767,1111,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-38,text,true,,556,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/288927625,1111,0,0
+1796250400878,4,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-38,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,4,0,0
+1796250400882,6,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-38,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,6,0,0
+1796250400888,2,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-38,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,2,0,0
+1796250400890,4,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-38,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250400894,3,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-38,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,3,0,0
+1796250400897,3,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-38,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/288927625/product/30/color/DD3A5B?quantity=1,3,0,0
+1796250400900,1313,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-38,text,false,,2675,0,10,30,http://192.168.1.64:8080/order/api/v1/carts/288927625/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250400672,1541,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,4151,1019,9,29,null,0,0,0
+1796250400672,1541,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,4151,1019,9,29,null,0,0,0
+1796250400672,125,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-40,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,125,0,0
+1796250400798,1415,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-40,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,12,32,http://192.168.1.64:8080/order/api/v1/carts/441672062,0,0,0
+1796250393794,8419,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,104384,4634,7,27,null,0,0,0
+1796250393794,8419,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,104384,4634,7,27,null,0,0,0
+1796250393794,128,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-34,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,128,0,0
+1796250393922,2687,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-34,text,true,,813,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/733437406,2687,0,2
+1796250396609,3427,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-34,text,true,,557,706,40,90,http://192.168.1.64:8080/order/api/v1/carts/733437406,3427,0,0
+1796250400037,9,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-34,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,6,0,0
+1796250400046,6,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-34,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,5,0,0
+1796250400052,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-34,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250400055,10,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-34,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,10,0,0
+1796250400065,4,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-34,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,3,0,0
+1796250400069,10,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-34,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/733437406/product/30/color/DD3A5B?quantity=1,10,0,0
+1796250400079,2135,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-34,text,false,,2675,0,7,27,http://192.168.1.64:8080/order/api/v1/carts/733437406/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250401431,782,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,4157,1021,7,27,null,0,0,0
+1796250401431,782,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,4157,1021,7,27,null,0,0,0
+1796250401431,130,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-3,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,130,0,3
+1796250401562,651,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-3,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,10,30,http://192.168.1.64:8080/order/api/v1/carts/365778129,0,0,0
+1796250396745,5469,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,104377,4624,5,25,null,0,0,0
+1796250396745,5469,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,104377,4624,5,25,null,0,0,0
+1796250396745,107,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-29,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,107,0,2
+1796250396853,1540,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-29,text,true,,812,483,40,90,http://192.168.1.64:8080/order/api/v1/carts/623792975,1540,0,1
+1796250398394,3240,01_AddProduct-69,200,,TG_SearchProductAndAddToCart 2-29,text,true,,557,702,40,90,http://192.168.1.64:8080/order/api/v1/carts/623792975,3240,0,0
+1796250401634,3,01_AddProduct-71,200,,TG_SearchProductAndAddToCart 2-29,bin,true,,17747,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5505,3,0,0
+1796250401637,2,01_AddProduct-70,200,,TG_SearchProductAndAddToCart 2-29,bin,true,,28322,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5300,2,0,0
+1796250401639,3,01_AddProduct-72,200,,TG_SearchProductAndAddToCart 2-29,bin,true,,11420,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250401642,12,01_AddProduct-73,200,,TG_SearchProductAndAddToCart 2-29,bin,true,,25346,371,40,90,http://localhost:8080/catalog/fetchImage?image_id=5700,12,0,0
+1796250401654,5,01_AddProduct-74,200,,TG_SearchProductAndAddToCart 2-29,bin,true,,15452,345,40,90,http://localhost:8080/catalog/fetchImage?image_id=5504,5,0,0
+1796250401659,6,01_AddProduct-75,200,,TG_SearchProductAndAddToCart 2-29,,true,,570,591,40,90,http://192.168.1.64:8080/order/api/v1/carts/623792975/product/30/color/DD3A5B?quantity=1,6,0,0
+1796250401665,550,01_AddProduct-76,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-29,text,false,,2675,0,5,25,http://192.168.1.64:8080/order/api/v1/carts/623792975/product/30/color/DD3A5B?quantity=1,0,0,0
+1796250398545,3670,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,4969,1508,5,25,null,0,0,0
+1796250398545,3670,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,4969,1508,5,25,null,0,0,0
+1796250398545,290,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-13,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,290,0,2
+1796250398835,3092,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-13,text,true,,812,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/794338288,3092,0,0
+1796250401927,288,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-13,text,false,,2675,0,5,25,http://192.168.1.64:8080/order/api/v1/carts/794338288,0,0,0
+1796250400219,1995,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,4157,1021,3,23,null,0,0,0
+1796250400219,1995,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,4157,1021,3,23,null,0,0,0
+1796250400219,150,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-16,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,150,0,3
+1796250400369,1845,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-16,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,7,27,http://192.168.1.64:8080/order/api/v1/carts/172922620,0,0,0
+1796250397822,4393,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,4942,1508,3,23,null,0,0,0
+1796250397822,4393,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,4942,1508,3,23,null,0,0,0
+1796250397822,114,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-24,text,true,,1482,1021,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,114,0,2
+1796250397936,2153,01_AddProduct-68,200,,TG_SearchProductAndAddToCart 2-24,text,true,,785,487,40,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,2153,0,0
+1796250400089,2126,01_AddProduct-69,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-24,text,false,,2675,0,3,23,http://192.168.1.64:8080/order/api/v1/carts/418038959,0,0,0
+1796250400770,1445,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,4151,1019,1,21,null,0,0,0
+1796250400770,1445,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,4151,1019,1,21,null,0,0,0
+1796250400770,109,01_AddProduct-67,200,,TG_SearchProductAndAddToCart 2-18,text,true,,1476,1019,40,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,109,0,0
+1796250400879,1336,01_AddProduct-68,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-18,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,4,24,http://192.168.1.64:8080/order/api/v1/carts/679317671,0,0,0
+1796250401971,245,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,5287,2033,20,20,null,0,0,0
+1796250401971,245,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,5287,2033,20,20,null,0,0,0
+1796250401971,2,01_AddProduct-3,200,,TG_Purchase 3-9,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,2,0,0
+1796250401974,101,01_Purchase-4,200,,TG_Purchase 3-9,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,101,0,0
+1796250402075,4,01_Purchase-5,200,,TG_Purchase 3-9,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/884950305,4,0,0
+1796250402079,137,01_Purchase-6,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-9,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,21,http://192.168.1.64:8080/order/api/v1/carts/884950305,0,0,0
+1796250396155,6062,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,71757,4283,20,20,null,0,0,0
+1796250396155,3178,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-5,,true,,3424,2520,20,90,null,0,2,0
+1796250396155,3,01_AddProduct-3,200,,TG_Purchase 3-5,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,3,0,0
+1796250396158,118,01_Purchase-4,200,,TG_Purchase 3-5,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,118,0,0
+1796250396277,7,01_Purchase-5,200,,TG_Purchase 3-5,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/203093834,7,0,0
+1796250396285,3050,01_Purchase-6,200,,TG_Purchase 3-5,text,true,,812,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/203093834,3050,0,0
+1796250399336,41,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-5,,true,,65088,1113,20,90,null,0,0,2
+1796250399336,9,01_Purchase-9,200,,TG_Purchase 3-5,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,8,0,2
+1796250399345,12,01_Purchase-7,200,,TG_Purchase 3-5,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,12,0,0
+1796250399357,20,01_Purchase-8,200,,TG_Purchase 3-5,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,9,0,0
+1796250399377,2841,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,3245,650,20,20,null,0,0,0
+1796250399377,7,01_Purchase-10,200,,TG_Purchase 3-5,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/203093834/product/30/color/DD3A5B?quantity=2,7,0,0
+1796250399384,2834,01_Purchase-11,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-5,text,false,,2675,0,20,20,http://192.168.1.64:8080/order/api/v1/carts/203093834/product/30/color/DD3A5B?quantity=2,0,0,0
+1796250400595,1622,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,5281,2032,18,18,null,0,0,0
+1796250400595,1622,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,5281,2032,18,18,null,0,0,0
+1796250400595,8,01_AddProduct-3,200,,TG_Purchase 3-14,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,8,0,0
+1796250400603,167,01_Purchase-4,200,,TG_Purchase 3-14,text,true,,1476,998,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,167,0,0
+1796250400771,4,01_Purchase-5,200,,TG_Purchase 3-14,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/623792975,4,0,0
+1796250400775,1442,01_Purchase-6,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-14,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,20,http://192.168.1.64:8080/order/api/v1/carts/623792975,0,0,0
+1796250395144,7071,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,77238,8267,18,18,null,0,0,0
+1796250395144,3267,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-18,,true,,3417,2515,20,90,null,0,4,0
+1796250395145,2,01_AddProduct-3,200,,TG_Purchase 3-18,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,1,0,0
+1796250395147,145,01_Purchase-4,200,,TG_Purchase 3-18,text,true,,1476,998,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,145,0,0
+1796250395293,4,01_Purchase-5,200,,TG_Purchase 3-18,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/236506813,4,0,0
+1796250395298,3116,01_Purchase-6,200,,TG_Purchase 3-18,text,true,,811,483,20,90,http://192.168.1.64:8080/order/api/v1/carts/236506813,3116,0,0
+1796250398416,53,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-18,,true,,65088,1113,20,90,null,0,0,1
+1796250398416,13,01_Purchase-9,200,,TG_Purchase 3-18,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,13,0,1
+1796250398429,30,01_Purchase-7,200,,TG_Purchase 3-18,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,30,0,0
+1796250398459,10,01_Purchase-8,200,,TG_Purchase 3-18,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,10,0,0
+1796250398469,3747,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,8733,4639,18,18,null,0,0,0
+1796250398469,13,01_Purchase-10,200,,TG_Purchase 3-18,,true,,570,646,20,90,http://192.168.1.64:8080/order/api/v1/carts/236506813/product/15/color/414141?quantity=1,13,0,0
+1796250398482,3357,01_Purchase-11,201,,TG_Purchase 3-18,text,true,,815,688,20,90,http://192.168.1.64:8080/order/api/v1/carts/236506813/product/15/color/414141?quantity=1,3357,0,0
+1796250401839,4,01_Purchase-12,200,,TG_Purchase 3-18,,true,,560,579,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,4,0,3
+1796250401843,24,01_Purchase-13,200,,TG_Purchase 3-18,text,true,,1811,1066,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,24,0,0
+1796250401868,2,01_Purchase-14,200,,TG_Purchase 3-18,,true,,560,582,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,2,0,0
+1796250401870,26,01_Purchase-15,200,,TG_Purchase 3-18,text,true,,1742,1078,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,26,0,0
+1796250401896,320,01_Purchase-16,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-18,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,20,http://192.168.1.64:8080/order/api/v1/carts/236506813,0,0,0
+1796250401099,1122,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,71753,4283,15,15,null,0,0,0
+1796250401099,931,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-20,,true,,3420,2520,20,90,null,0,1,2
+1796250401099,8,01_AddProduct-3,200,,TG_Purchase 3-20,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,8,0,2
+1796250401107,200,01_Purchase-4,200,,TG_Purchase 3-20,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,200,0,0
+1796250401307,3,01_Purchase-5,200,,TG_Purchase 3-20,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/218830166,3,0,0
+1796250401311,720,01_Purchase-6,200,,TG_Purchase 3-20,text,true,,808,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/218830166,720,0,0
+1796250402031,14,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-20,,true,,65088,1113,20,90,null,0,1,2
+1796250402031,7,01_Purchase-9,200,,TG_Purchase 3-20,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,2
+1796250402039,4,01_Purchase-7,200,,TG_Purchase 3-20,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,4,0,0
+1796250402043,3,01_Purchase-8,200,,TG_Purchase 3-20,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,3,0,0
+1796250402046,175,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,3245,650,15,15,null,0,0,0
+1796250402046,6,01_Purchase-10,200,,TG_Purchase 3-20,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/218830166/product/27/color/414141?quantity=1,6,0,0
+1796250402052,169,01_Purchase-11,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-20,text,false,,2675,0,15,15,http://192.168.1.64:8080/order/api/v1/carts/218830166/product/27/color/414141?quantity=1,0,0,0
+1796250400049,2170,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,5287,2033,13,13,null,0,0,0
+1796250400049,2170,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,5287,2033,13,13,null,0,0,0
+1796250400049,2,01_AddProduct-3,200,,TG_Purchase 3-10,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,2,0,0
+1796250400051,158,01_Purchase-4,200,,TG_Purchase 3-10,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,158,0,0
+1796250400209,8,01_Purchase-5,200,,TG_Purchase 3-10,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/880372608,8,0,0
+1796250400217,2002,01_Purchase-6,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-10,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,18,18,http://192.168.1.64:8080/order/api/v1/carts/880372608,0,0,0
+1796250397360,4863,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,71758,4283,11,11,null,0,0,0
+1796250397360,2956,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-3,,true,,3425,2520,20,90,null,0,2,0
+1796250397360,4,01_AddProduct-3,200,,TG_Purchase 3-3,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,4,0,0
+1796250397364,136,01_Purchase-4,200,,TG_Purchase 3-3,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,136,0,0
+1796250397502,3,01_Purchase-5,200,,TG_Purchase 3-3,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/864548148,3,0,0
+1796250397505,2813,01_Purchase-6,200,,TG_Purchase 3-3,text,true,,813,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/864548148,2813,0,0
+1796250400319,22,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-3,,true,,65088,1113,20,90,null,0,1,0
+1796250400319,5,01_Purchase-9,200,,TG_Purchase 3-3,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,5,0,0
+1796250400324,10,01_Purchase-7,200,,TG_Purchase 3-3,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,10,0,0
+1796250400335,7,01_Purchase-8,200,,TG_Purchase 3-3,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,7,0,0
+1796250400342,1882,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,3245,650,11,11,null,0,0,0
+1796250400342,10,01_Purchase-10,200,,TG_Purchase 3-3,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/864548148/product/27/color/414141?quantity=1,10,0,0
+1796250400352,1872,01_Purchase-11,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-3,text,false,,2675,0,11,11,http://192.168.1.64:8080/order/api/v1/carts/864548148/product/27/color/414141?quantity=1,0,0,0
+1796250394421,7795,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,77213,8304,11,11,null,0,0,0
+1796250394421,3011,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-15,,true,,3425,2520,20,90,null,0,2,3
+1796250394421,17,01_AddProduct-3,200,,TG_Purchase 3-15,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,17,0,2
+1796250394438,157,01_Purchase-4,200,,TG_Purchase 3-15,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,157,0,0
+1796250394596,19,01_Purchase-5,200,,TG_Purchase 3-15,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/416097306,19,0,1
+1796250394615,2818,01_Purchase-6,200,,TG_Purchase 3-15,text,true,,813,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/416097306,2818,0,0
+1796250397435,25,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-15,,true,,65088,1113,20,90,null,0,0,0
+1796250397435,19,01_Purchase-9,200,,TG_Purchase 3-15,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250397454,3,01_Purchase-7,200,,TG_Purchase 3-15,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,3,0,0
+1796250397457,3,01_Purchase-8,200,,TG_Purchase 3-15,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,2,0,0
+1796250397460,4757,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,8700,4671,11,11,null,0,0,0
+1796250397460,3,01_Purchase-10,200,,TG_Purchase 3-15,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/416097306/product/30/color/DD3A5B?quantity=2,3,0,0
+1796250397464,3018,01_Purchase-11,201,,TG_Purchase 3-15,text,true,,778,692,20,90,http://192.168.1.64:8080/order/api/v1/carts/416097306/product/30/color/DD3A5B?quantity=2,3018,0,0
+1796250400482,3,01_Purchase-12,200,,TG_Purchase 3-15,,true,,560,583,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,3,0,0
+1796250400485,22,01_Purchase-13,200,,TG_Purchase 3-15,text,true,,1813,1074,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,22,0,0
+1796250400507,1,01_Purchase-14,200,,TG_Purchase 3-15,,true,,560,586,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,1,0,0
+1796250400509,25,01_Purchase-15,200,,TG_Purchase 3-15,text,true,,1744,1086,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,25,0,0
+1796250400534,1683,01_Purchase-16,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-15,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,20,http://192.168.1.64:8080/order/api/v1/carts/416097306,0,0,0
+1796250394817,7398,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,77211,8304,10,10,null,0,0,0
+1796250394817,3144,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-1,,true,,3423,2520,20,90,null,0,1,0
+1796250394817,17,01_AddProduct-3,200,,TG_Purchase 3-1,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,17,0,0
+1796250394834,177,01_Purchase-4,200,,TG_Purchase 3-1,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,177,0,0
+1796250395011,5,01_Purchase-5,200,,TG_Purchase 3-1,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/867260967,5,0,0
+1796250395016,2945,01_Purchase-6,200,,TG_Purchase 3-1,text,true,,811,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/867260967,2945,0,0
+1796250397963,26,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-1,,true,,65088,1113,20,90,null,0,0,0
+1796250397963,9,01_Purchase-9,200,,TG_Purchase 3-1,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,5,0,0
+1796250397972,9,01_Purchase-7,200,,TG_Purchase 3-1,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,9,0,0
+1796250397981,8,01_Purchase-8,200,,TG_Purchase 3-1,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,8,0,0
+1796250397989,4227,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,8700,4671,10,10,null,0,0,0
+1796250397989,11,01_Purchase-10,200,,TG_Purchase 3-1,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/867260967/product/29/color/414141?quantity=1,11,0,0
+1796250398000,3235,01_Purchase-11,201,,TG_Purchase 3-1,text,true,,778,692,20,90,http://192.168.1.64:8080/order/api/v1/carts/867260967/product/29/color/414141?quantity=1,3235,0,0
+1796250401235,12,01_Purchase-12,200,,TG_Purchase 3-1,,true,,560,583,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,12,0,0
+1796250401247,60,01_Purchase-13,200,,TG_Purchase 3-1,text,true,,1813,1074,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,60,0,0
+1796250401307,1,01_Purchase-14,200,,TG_Purchase 3-1,,true,,560,586,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,1,0,0
+1796250401308,30,01_Purchase-15,200,,TG_Purchase 3-1,text,true,,1744,1086,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,30,0,0
+1796250401338,878,01_Purchase-16,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-1,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,20,http://192.168.1.64:8080/order/api/v1/carts/867260967,0,0,0
+1796250401457,762,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,5287,2033,5,5,null,0,0,0
+1796250401457,762,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,5287,2033,5,5,null,0,0,0
+1796250401457,3,01_AddProduct-3,200,,TG_Purchase 3-11,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,3,0,0
+1796250401460,114,01_Purchase-4,200,,TG_Purchase 3-11,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,114,0,0
+1796250401575,8,01_Purchase-5,200,,TG_Purchase 3-11,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/418038959,8,0,0
+1796250401583,636,01_Purchase-6,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-11,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,18,18,http://192.168.1.64:8080/order/api/v1/carts/418038959,0,0,0
+1796250402103,122,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,3235,522,4,4,null,0,0,0
+1796250402103,122,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,3235,522,4,4,null,0,0,0
+1796250402103,2,01_AddProduct-3,200,,TG_Purchase 3-13,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,2,0,0
+1796250402105,120,01_Purchase-4,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-13,text,false,Test failed: text expected to contain /Login Successful/,2675,0,8,8,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796250394642,7573,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,77212,8304,4,4,null,0,0,0
+1796250394642,3011,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-7,,true,,3422,2520,20,90,null,0,0,0
+1796250394642,9,01_AddProduct-3,200,,TG_Purchase 3-7,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,9,0,0
+1796250394651,163,01_Purchase-4,200,,TG_Purchase 3-7,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,163,0,0
+1796250394814,6,01_Purchase-5,200,,TG_Purchase 3-7,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/794338288,6,0,0
+1796250394820,2833,01_Purchase-6,200,,TG_Purchase 3-7,text,true,,810,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/794338288,2833,0,0
+1796250397654,15,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-7,,true,,65088,1113,20,90,null,0,0,0
+1796250397654,6,01_Purchase-9,200,,TG_Purchase 3-7,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,5,0,0
+1796250397660,4,01_Purchase-7,200,,TG_Purchase 3-7,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,4,0,0
+1796250397664,5,01_Purchase-8,200,,TG_Purchase 3-7,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,5,0,0
+1796250397669,4547,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,8702,4671,4,4,null,0,0,0
+1796250397669,9,01_Purchase-10,200,,TG_Purchase 3-7,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/794338288/product/27/color/414141?quantity=1,9,0,0
+1796250397678,2842,01_Purchase-11,201,,TG_Purchase 3-7,text,true,,780,692,20,90,http://192.168.1.64:8080/order/api/v1/carts/794338288/product/27/color/414141?quantity=1,2842,0,0
+1796250400520,3,01_Purchase-12,200,,TG_Purchase 3-7,,true,,560,583,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,3,0,0
+1796250400523,29,01_Purchase-13,200,,TG_Purchase 3-7,text,true,,1813,1074,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,29,0,0
+1796250400553,0,01_Purchase-14,200,,TG_Purchase 3-7,,true,,560,586,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,0,0,0
+1796250400553,30,01_Purchase-15,200,,TG_Purchase 3-7,text,true,,1744,1086,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,30,0,0
+1796250400583,1633,01_Purchase-16,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-7,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,20,21,http://192.168.1.64:8080/order/api/v1/carts/794338288,0,0,0
+1796250394330,7889,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,77217,8304,2,2,null,0,0,0
+1796250394330,2978,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 3-12,,true,,3427,2520,20,90,null,0,0,0
+1796250394330,2,01_AddProduct-3,200,,TG_Purchase 3-12,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,2,0,0
+1796250394332,170,01_Purchase-4,200,,TG_Purchase 3-12,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,170,0,0
+1796250394502,12,01_Purchase-5,200,,TG_Purchase 3-12,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/343829654,12,0,0
+1796250394514,2794,01_Purchase-6,200,,TG_Purchase 3-12,text,true,,815,487,20,90,http://192.168.1.64:8080/order/api/v1/carts/343829654,2794,0,0
+1796250397308,34,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 3-12,,true,,65088,1113,20,90,null,0,1,0
+1796250397308,4,01_Purchase-9,200,,TG_Purchase 3-12,bin,true,,25346,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5700,4,0,0
+1796250397313,20,01_Purchase-7,200,,TG_Purchase 3-12,bin,true,,28322,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5300,20,0,0
+1796250397333,10,01_Purchase-8,200,,TG_Purchase 3-12,bin,true,,11420,371,20,90,http://localhost:8080/catalog/fetchImage?image_id=5800,10,0,0
+1796250397343,4876,01_PurchaseAddToCart,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,8702,4671,2,2,null,0,0,0
+1796250397344,17,01_Purchase-10,200,,TG_Purchase 3-12,,true,,570,650,20,90,http://192.168.1.64:8080/order/api/v1/carts/343829654/product/15/color/414141?quantity=1,17,0,0
+1796250397361,3085,01_Purchase-11,201,,TG_Purchase 3-12,text,true,,780,692,20,90,http://192.168.1.64:8080/order/api/v1/carts/343829654/product/15/color/414141?quantity=1,3085,0,0
+1796250400447,3,01_Purchase-12,200,,TG_Purchase 3-12,,true,,560,583,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,3,0,0
+1796250400450,46,01_Purchase-13,200,,TG_Purchase 3-12,text,true,,1813,1074,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,46,0,0
+1796250400496,1,01_Purchase-14,200,,TG_Purchase 3-12,,true,,560,586,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,1,0,0
+1796250400497,17,01_Purchase-15,200,,TG_Purchase 3-12,text,true,,1744,1086,20,90,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,17,0,0
+1796250400514,1706,01_Purchase-16,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-12,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,17,17,http://192.168.1.64:8080/order/api/v1/carts/343829654,0,0,0
+1796250399753,2471,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,5287,2033,1,1,null,0,0,0
+1796250399753,2471,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,5287,2033,1,1,null,0,0,0
+1796250399753,8,01_AddProduct-3,200,,TG_Purchase 3-6,,true,,560,522,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,8,0,0
+1796250399761,156,01_Purchase-4,200,,TG_Purchase 3-6,text,true,,1482,999,20,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,156,0,0
+1796250399917,11,01_Purchase-5,200,,TG_Purchase 3-6,,true,,570,512,20,90,http://192.168.1.64:8080/order/api/v1/carts/609523664,11,0,0
+1796250399929,2295,01_Purchase-6,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-6,text,false,"javax.script.ScriptException: groovy.json.JsonException: Unable to determine the current character, it is not a string, number, array, or object
+
+The current character read is 'j' with an int value of 106
+Unable to determine the current character, it is not a string, number, array, or object
+line number 1
+index number 0
+java.net.SocketException: Socket closed
+^",2675,0,11,11,http://192.168.1.64:8080/order/api/v1/carts/609523664,0,0,0
