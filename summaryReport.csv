@@ -1,0 +1,55 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796230708289,3378,UC04_Purchase,500,"Number of samples in transaction : 4, number of failing samples : 1",TG_Purchase 1-13,,false,,80850,15471,12,12,null,0,5,4
+1796230708289,771,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 1-13,,true,,3505,2414,25,25,null,0,2,2
+1796230708289,9,01_AddProduct-3,200,,TG_Purchase 1-13,,true,,560,522,13,13,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,9,0,1
+1796230708298,92,01_Purchase-4,200,,TG_Purchase 1-13,text,true,,1482,999,15,15,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,92,0,0
+1796230708391,5,01_Purchase-5,200,,TG_Purchase 1-13,,true,,570,459,15,15,http://192.168.1.64:8080/order/api/v1/carts/571316806,5,0,1
+1796230708396,665,01_Purchase-6,200,,TG_Purchase 1-13,text,true,,893,434,25,25,http://192.168.1.64:8080/order/api/v1/carts/571316806,665,0,0
+1796230709062,26,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 1-13,,true,,65088,1113,25,25,null,0,0,2
+1796230709062,7,01_Purchase-9,200,,TG_Purchase 1-13,bin,true,,25346,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,2
+1796230709069,6,01_Purchase-7,200,,TG_Purchase 1-13,bin,true,,28322,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5300,6,0,0
+1796230709075,13,01_Purchase-8,200,,TG_Purchase 1-13,bin,true,,11420,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5800,13,0,0
+1796230709088,1940,01_PurchaseAddToCart,200,"Number of samples in transaction : 12, number of failing samples : 0",TG_Purchase 1-13,,true,,10797,8744,20,20,null,0,3,0
+1796230709088,5,01_Purchase-10,200,,TG_Purchase 1-13,,true,,570,650,25,25,http://192.168.1.64:8080/order/api/v1/carts/571316806/product/30/color/DD3A5B?quantity=2,5,0,0
+1796230709093,1022,01_Purchase-11,200,,TG_Purchase 1-13,text,true,,828,692,24,24,http://192.168.1.64:8080/order/api/v1/carts/571316806/product/30/color/DD3A5B?quantity=2,1022,0,0
+1796230710115,3,01_Purchase-12,200,,TG_Purchase 1-13,,true,,560,583,24,24,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,3,0,0
+1796230710118,33,01_Purchase-13,200,,TG_Purchase 1-13,text,true,,1813,1074,24,24,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,33,0,0
+1796230710152,5,01_Purchase-14,200,,TG_Purchase 1-13,,true,,560,586,24,24,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,5,0,0
+1796230710158,44,01_Purchase-15,200,,TG_Purchase 1-13,text,true,,1744,1086,23,23,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,44,0,0
+1796230710202,697,01_Purchase-16,200,,TG_Purchase 1-13,text,true,,813,487,20,20,http://192.168.1.64:8080/order/api/v1/carts/571316806,697,0,0
+1796230710900,5,01_Purchase-17,200,,TG_Purchase 1-13,,true,,570,612,20,20,http://192.168.1.64:8080/order/api/v1/shippingcost/,5,0,0
+1796230710905,84,01_Purchase-18,200,,TG_Purchase 1-13,text,true,,582,861,20,20,http://192.168.1.64:8080/order/api/v1/shippingcost/,84,0,0
+1796230710989,2,01_Purchase-19,200,,TG_Purchase 1-13,,true,,560,597,20,20,http://192.168.1.64:8081//accountservice/ws/GetAccountPaymentPreferencesRequest,2,0,0
+1796230710991,37,01_Purchase-20,200,,TG_Purchase 1-13,text,true,,893,1130,20,20,http://192.168.1.64:8081//accountservice/ws/GetAccountPaymentPreferencesRequest,37,0,0
+1796230711028,3,01_Purchase-21,200,,TG_Purchase 1-13,text,true,,1304,386,20,20,http://localhost:8080/app/order/views/orderPayment-page.html,3,0,0
+1796230711031,641,01_PurchasePaySafe,500,"Number of samples in transaction : 3, number of failing samples : 1",TG_Purchase 1-13,,false,,1460,3200,12,12,null,0,0,0
+1796230711031,9,01_Purchase-26,200,,TG_Purchase 1-13,,true,,560,588,20,20,http://192.168.1.64:8081//accountservice/ws/UpdateSafePayMethodRequest,9,0,0
+1796230711040,10,01_Purchase-27,200,,TG_Purchase 1-13,,true,,570,635,20,20,http://192.168.1.64:8080/order/api/v1/orders/users/571316806,10,0,0
+1796230711050,622,01_Purchase-29,500,,TG_Purchase 1-13,text,false,Order HTTP error: 500,330,1977,12,12,http://192.168.1.64:8080/order/api/v1/orders/users/571316806,622,0,0
+1796230708487,3427,UC04_Purchase,500,"Number of samples in transaction : 4, number of failing samples : 1",TG_Purchase 1-18,,false,,80844,15471,10,10,null,0,7,3
+1796230708487,933,01_PurchaseLogin,200,"Number of samples in transaction : 4, number of failing samples : 0",TG_Purchase 1-18,,true,,3503,2414,25,25,null,0,2,2
+1796230708488,6,01_AddProduct-3,200,,TG_Purchase 1-18,,true,,560,522,18,18,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,6,0,1
+1796230708494,107,01_Purchase-4,200,,TG_Purchase 1-18,text,true,,1482,999,20,20,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,107,0,0
+1796230708602,4,01_Purchase-5,200,,TG_Purchase 1-18,,true,,570,459,20,20,http://192.168.1.64:8080/order/api/v1/carts/707441177,4,0,1
+1796230708606,816,01_Purchase-6,200,,TG_Purchase 1-18,text,true,,891,434,25,25,http://192.168.1.64:8080/order/api/v1/carts/707441177,816,0,0
+1796230709422,12,01_Purchase_Get_images,200,"Number of samples in transaction : 3, number of failing samples : 0",TG_Purchase 1-18,,true,,65088,1113,25,25,null,0,2,1
+1796230709423,7,01_Purchase-9,200,,TG_Purchase 1-18,bin,true,,25346,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5700,7,0,1
+1796230709430,3,01_Purchase-7,200,,TG_Purchase 1-18,bin,true,,28322,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5300,3,0,0
+1796230709434,2,01_Purchase-8,200,,TG_Purchase 1-18,bin,true,,11420,371,25,25,http://localhost:8080/catalog/fetchImage?image_id=5800,2,0,0
+1796230709436,1775,01_PurchaseAddToCart,200,"Number of samples in transaction : 12, number of failing samples : 0",TG_Purchase 1-18,,true,,10797,8744,19,19,null,0,2,0
+1796230709437,4,01_Purchase-10,200,,TG_Purchase 1-18,,true,,570,650,25,25,http://192.168.1.64:8080/order/api/v1/carts/707441177/product/27/color/414141?quantity=1,4,0,0
+1796230709441,878,01_Purchase-11,200,,TG_Purchase 1-18,text,true,,830,692,23,23,http://192.168.1.64:8080/order/api/v1/carts/707441177/product/27/color/414141?quantity=1,878,0,0
+1796230710319,3,01_Purchase-12,200,,TG_Purchase 1-18,,true,,560,583,23,23,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,3,0,0
+1796230710322,19,01_Purchase-13,200,,TG_Purchase 1-18,text,true,,1813,1074,23,23,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdRequest,19,0,0
+1796230710341,1,01_Purchase-14,200,,TG_Purchase 1-18,,true,,560,586,23,23,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,1,0,0
+1796230710342,21,01_Purchase-15,200,,TG_Purchase 1-18,text,true,,1744,1086,23,23,http://192.168.1.64:8081//accountservice/ws/GetAccountByIdNewRequest,21,0,0
+1796230710363,737,01_Purchase-16,200,,TG_Purchase 1-18,text,true,,811,487,19,19,http://192.168.1.64:8080/order/api/v1/carts/707441177,737,0,0
+1796230711101,4,01_Purchase-17,200,,TG_Purchase 1-18,,true,,570,612,19,19,http://192.168.1.64:8080/order/api/v1/shippingcost/,4,0,0
+1796230711105,82,01_Purchase-18,200,,TG_Purchase 1-18,text,true,,582,861,19,19,http://192.168.1.64:8080/order/api/v1/shippingcost/,82,0,0
+1796230711187,1,01_Purchase-19,200,,TG_Purchase 1-18,,true,,560,597,19,19,http://192.168.1.64:8081//accountservice/ws/GetAccountPaymentPreferencesRequest,1,0,0
+1796230711188,18,01_Purchase-20,200,,TG_Purchase 1-18,text,true,,893,1130,19,19,http://192.168.1.64:8081//accountservice/ws/GetAccountPaymentPreferencesRequest,18,0,0
+1796230711206,7,01_Purchase-21,200,,TG_Purchase 1-18,text,true,,1304,386,19,19,http://localhost:8080/app/order/views/orderPayment-page.html,7,0,0
+1796230711213,707,01_PurchasePaySafe,500,"Number of samples in transaction : 3, number of failing samples : 1",TG_Purchase 1-18,,false,,1456,3200,10,10,null,0,1,0
+1796230711213,5,01_Purchase-26,200,,TG_Purchase 1-18,,true,,560,588,19,19,http://192.168.1.64:8081//accountservice/ws/UpdateSafePayMethodRequest,5,0,0
+1796230711218,4,01_Purchase-27,200,,TG_Purchase 1-18,,true,,570,635,19,19,http://192.168.1.64:8080/order/api/v1/orders/users/707441177,4,0,0
+1796230711222,698,01_Purchase-29,500,,TG_Purchase 1-18,text,false,Order HTTP error: 500,326,1977,10,10,http://192.168.1.64:8080/order/api/v1/orders/users/707441177,698,0,0
