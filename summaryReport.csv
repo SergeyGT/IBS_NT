@@ -1,1 +1,276 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796243462684,47706,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-25,,false,,2593,0,25,100,null,0,0,0
+1796243462684,47706,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-25,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461725,48666,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-1,,false,,2593,0,25,100,null,0,0,0
+1796243461726,48665,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-1,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243461813,48579,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-3,,false,,2593,0,25,100,null,0,0,0
+1796243461813,48579,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-3,text,false,,2593,0,25,100,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462004,48389,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-8,,false,,2593,0,22,97,null,0,0,0
+1796243462004,48389,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-8,text,false,,2593,0,23,98,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463526,46868,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-23,,false,,2593,0,22,97,null,0,0,0
+1796243463526,46868,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-23,text,false,,2593,0,22,97,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463908,46487,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-17,,false,,2593,0,20,95,null,0,0,0
+1796243463908,46487,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-17,text,false,,2593,0,20,95,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461858,48537,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-4,,false,,2593,0,19,94,null,0,0,0
+1796243461858,48537,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-4,text,false,,2593,0,19,94,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461923,48473,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-6,,false,,2593,0,18,93,null,0,0,0
+1796243461923,48473,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-6,text,false,,2593,0,18,93,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463908,46489,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-24,,false,,2593,0,17,92,null,0,0,0
+1796243463908,46489,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-24,text,false,,2593,0,17,92,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463181,47216,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-19,,false,,2593,0,16,91,null,0,0,0
+1796243463181,47216,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-19,text,false,,2593,0,16,91,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463526,46872,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-10,,false,,2593,0,15,90,null,0,0,0
+1796243463526,46872,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-10,text,false,,2593,0,15,90,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462484,47914,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-20,,false,,2593,0,14,89,null,0,0,0
+1796243462484,47914,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-20,text,false,,2593,0,14,89,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463908,46491,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-15,,false,,2593,0,13,88,null,0,0,0
+1796243463908,46491,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-15,text,false,,2593,0,13,88,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461883,48516,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-5,,false,,2593,0,12,87,null,0,0,0
+1796243461883,48516,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-5,text,false,,2593,0,12,87,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462903,47497,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-12,,false,,2593,0,11,86,null,0,0,0
+1796243462904,47496,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-12,text,false,,2593,0,11,86,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462564,47837,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-22,,false,,2593,0,10,85,null,0,0,0
+1796243462564,47837,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-22,text,false,,2593,0,10,85,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462244,48157,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-14,,false,,2593,0,9,84,null,0,0,0
+1796243462245,48156,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-14,text,false,,2593,0,9,84,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461767,48635,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-2,,false,,2593,0,8,83,null,0,0,0
+1796243461767,48635,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-2,text,false,,2593,0,8,83,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461964,48438,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-7,,false,,2593,0,7,82,null,0,0,0
+1796243461964,48438,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-7,text,false,,2593,0,7,82,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462124,48281,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-11,,false,,2593,0,6,81,null,0,0,0
+1796243462124,48281,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-11,text,false,,2593,0,6,81,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243462347,48058,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-9,,false,,2593,0,5,80,null,0,0,0
+1796243462347,48058,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-9,text,false,,2593,0,5,80,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463526,46879,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-21,,false,,2593,0,4,79,null,0,0,0
+1796243463526,46879,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-21,text,false,,2593,0,4,79,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463908,46497,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-13,,false,,2593,0,3,78,null,0,0,0
+1796243463181,47224,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-18,,false,,2593,0,3,78,null,0,0,0
+1796243463908,46497,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-13,text,false,,2593,0,3,78,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463181,47224,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-18,text,false,,2593,0,3,78,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462903,47503,01_GoToLogin,Non HTTP response code: java.net.SocketException,,TG_Login 1-16,,false,,2593,0,1,76,null,0,0,0
+1796243462904,47502,01_GoToLogin-60,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Login 1-16,text,false,,2593,0,1,76,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243465724,44691,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,2675,0,25,75,null,0,0,0
+1796243465724,44691,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-9,,false,,2675,0,25,75,null,0,0,0
+1796243465725,44690,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-9,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461861,48555,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-4,,false,,2675,0,25,75,null,0,0,0
+1796243461861,48555,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-4,,false,,2675,0,25,75,null,0,0,0
+1796243461861,48555,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-4,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462700,47717,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-25,,false,,2675,0,25,75,null,0,0,0
+1796243462700,47717,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-25,,false,,2675,0,25,75,null,0,0,0
+1796243462701,47716,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-25,text,false,,2675,0,25,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461940,48477,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,2675,0,22,72,null,0,0,0
+1796243461940,48477,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-6,,false,,2675,0,22,72,null,0,0,0
+1796243461941,48476,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-6,text,false,,2675,0,22,72,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243464375,46041,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-22,,false,,2675,0,21,71,null,0,0,0
+1796243464375,46041,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-22,,false,,2675,0,21,71,null,0,0,0
+1796243464375,46041,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-22,text,false,,2675,0,21,71,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463262,47156,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,2675,0,20,70,null,0,0,0
+1796243465724,44693,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,2675,0,20,70,null,0,0,0
+1796243463262,47156,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-15,,false,,2675,0,20,70,null,0,0,0
+1796243465724,44693,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-11,,false,,2675,0,20,70,null,0,0,0
+1796243463263,47155,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-15,text,false,,2675,0,20,70,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243465725,44692,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-11,text,false,,2675,0,20,70,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463716,46703,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-17,,false,,2675,0,18,68,null,0,0,0
+1796243463716,46703,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-17,,false,,2675,0,18,68,null,0,0,0
+1796243463717,46702,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-17,text,false,,2675,0,18,68,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243462848,47571,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,2675,0,18,68,null,0,0,0
+1796243462848,47571,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-7,,false,,2675,0,18,68,null,0,0,0
+1796243462849,47570,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-7,text,false,,2675,0,18,68,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243462180,48239,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,2675,0,16,66,null,0,0,0
+1796243462180,48239,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-12,,false,,2675,0,16,66,null,0,0,0
+1796243462181,48238,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-12,text,false,,2675,0,16,66,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463262,47158,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,2675,0,15,65,null,0,0,0
+1796243463262,47158,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-14,,false,,2675,0,15,65,null,0,0,0
+1796243463263,47157,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-14,text,false,,2675,0,15,65,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463716,46704,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-19,,false,,2675,0,14,64,null,0,0,0
+1796243463716,46704,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-19,,false,,2675,0,14,64,null,0,0,0
+1796243463717,46703,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-19,text,false,,2675,0,14,64,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461902,48518,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,2675,0,13,63,null,0,0,0
+1796243461902,48518,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-5,,false,,2675,0,13,63,null,0,0,0
+1796243461902,48518,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-5,text,false,,2675,0,13,63,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464375,46044,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-23,,false,,2675,0,12,62,null,0,0,0
+1796243464375,46044,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-23,,false,,2675,0,12,62,null,0,0,0
+1796243464375,46044,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-23,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243465212,45208,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-24,,false,,2675,0,12,62,null,0,0,0
+1796243465212,45208,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-24,,false,,2675,0,12,62,null,0,0,0
+1796243465213,45207,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-24,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461781,48641,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-2,,false,,2675,0,12,62,null,0,0,0
+1796243461781,48641,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-2,,false,,2675,0,12,62,null,0,0,0
+1796243461781,48641,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-2,text,false,,2675,0,12,62,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243465027,45394,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,2675,0,9,59,null,0,0,0
+1796243465027,45394,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-13,,false,,2675,0,9,59,null,0,0,0
+1796243465027,45394,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-13,text,false,,2675,0,9,59,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243462340,48082,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-16,,false,,2675,0,8,58,null,0,0,0
+1796243462340,48082,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-16,,false,,2675,0,8,58,null,0,0,0
+1796243462341,48081,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-16,text,false,,2675,0,8,58,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243465724,44697,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,2675,0,7,57,null,0,0,0
+1796243465724,44697,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-10,,false,,2675,0,7,57,null,0,0,0
+1796243465725,44696,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-10,text,false,,2675,0,7,57,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461741,48682,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,2675,0,6,56,null,0,0,0
+1796243461741,48682,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-1,,false,,2675,0,6,56,null,0,0,0
+1796243461741,48682,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-1,text,false,,2675,0,7,57,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243464375,46047,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-21,,false,,2675,0,5,55,null,0,0,0
+1796243464375,46047,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-21,,false,,2675,0,5,55,null,0,0,0
+1796243464375,46047,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-21,text,false,,2675,0,5,55,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462502,47921,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,2675,0,4,54,null,0,0,0
+1796243462502,47921,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-20,,false,,2675,0,4,54,null,0,0,0
+1796243462502,47921,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-20,text,false,,2675,0,4,54,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462021,48403,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-8,,false,,2675,0,3,53,null,0,0,0
+1796243462021,48403,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-8,,false,,2675,0,3,53,null,0,0,0
+1796243462021,48403,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-8,text,false,,2675,0,3,53,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463716,46708,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,2675,0,2,52,null,0,0,0
+1796243463716,46708,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-18,,false,,2675,0,2,52,null,0,0,0
+1796243463717,46707,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-18,text,false,,2675,0,2,52,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461820,48604,UC04_Purchase,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,2675,0,1,51,null,0,0,0
+1796243461820,48604,01_PurchaseLogin,Non HTTP response code: java.net.SocketException,,TG_Purchase 3-3,,false,,2675,0,1,51,null,0,0,0
+1796243461821,48603,01_AddProduct-3,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_Purchase 3-3,text,false,,2675,0,1,51,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461868,48548,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,2675,0,50,50,null,0,0,0
+1796243461868,48548,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-8,,false,,2675,0,50,50,null,0,0,0
+1796243461868,48548,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-8,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243464480,45933,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,2675,0,50,50,null,0,0,0
+1796243464480,45933,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-23,,false,,2675,0,50,50,null,0,0,0
+1796243464481,45932,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-23,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462408,48005,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,2675,0,48,48,null,0,0,0
+1796243462408,48005,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-35,,false,,2675,0,48,48,null,0,0,0
+1796243462408,48005,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-35,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461728,48683,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,2675,0,47,47,null,0,0,0
+1796243461728,48683,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-1,,false,,2675,0,47,47,null,0,0,0
+1796243461728,48683,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-1,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462548,47861,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-42,,false,,2675,0,46,46,null,0,0,0
+1796243462548,47861,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-42,,false,,2675,0,46,46,null,0,0,0
+1796243462548,47861,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-42,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243464480,45929,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-43,,false,,2675,0,45,45,null,0,0,0
+1796243464480,45929,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-43,,false,,2675,0,45,45,null,0,0,0
+1796243464481,45928,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-43,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464480,45929,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,2675,0,44,44,null,0,0,0
+1796243464480,45929,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-26,,false,,2675,0,44,44,null,0,0,0
+1796243464481,45928,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-26,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463937,46472,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-47,,false,,2675,0,43,43,null,0,0,0
+1796243463937,46472,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-47,,false,,2675,0,43,43,null,0,0,0
+1796243463938,46471,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-47,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463937,46477,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-45,,false,,2675,0,42,42,null,0,0,0
+1796243463937,46477,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-45,,false,,2675,0,42,42,null,0,0,0
+1796243463938,46476,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-45,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461928,48485,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,2675,0,41,41,null,0,0,0
+1796243461928,48485,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-11,,false,,2675,0,41,41,null,0,0,0
+1796243461929,48484,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-11,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461808,48601,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,2675,0,40,40,null,0,0,0
+1796243461808,48601,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-5,,false,,2675,0,40,40,null,0,0,0
+1796243461809,48600,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-5,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461828,48582,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,2675,0,39,39,null,0,0,0
+1796243461828,48582,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-6,,false,,2675,0,39,39,null,0,0,0
+1796243461828,48582,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-6,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462201,48213,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,2675,0,38,38,null,0,0,0
+1796243462201,48213,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-16,,false,,2675,0,38,38,null,0,0,0
+1796243462202,48212,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-16,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462147,48261,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,2675,0,37,37,null,0,0,0
+1796243462147,48261,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-22,,false,,2675,0,37,37,null,0,0,0
+1796243462148,48260,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-22,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464288,46118,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,2675,0,36,36,null,0,0,0
+1796243464288,46118,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-31,,false,,2675,0,36,36,null,0,0,0
+1796243464288,46118,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-31,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461768,48648,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,2675,0,35,35,null,0,0,0
+1796243461768,48648,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-3,,false,,2675,0,35,35,null,0,0,0
+1796243461769,48647,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-3,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243463343,47067,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,2675,0,34,34,null,0,0,0
+1796243463343,47067,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-37,,false,,2675,0,34,34,null,0,0,0
+1796243463343,47067,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-37,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461748,48665,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,2675,0,33,33,null,0,0,0
+1796243461748,48665,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-2,,false,,2675,0,33,33,null,0,0,0
+1796243461748,48665,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-2,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,2
+1796243463343,47068,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,2675,0,32,32,null,0,0,0
+1796243463343,47068,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-36,,false,,2675,0,32,32,null,0,0,0
+1796243463343,47068,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-36,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464288,46126,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-49,,false,,2675,0,31,31,null,0,0,0
+1796243464288,46126,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-49,,false,,2675,0,31,31,null,0,0,0
+1796243464288,46126,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-49,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463621,46791,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,2675,0,30,30,null,0,0,0
+1796243463621,46791,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-24,,false,,2675,0,30,30,null,0,0,0
+1796243463622,46790,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-24,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464288,46126,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,2675,0,30,30,null,0,0,0
+1796243464288,46126,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-34,,false,,2675,0,30,30,null,0,0,0
+1796243464288,46126,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-34,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461968,48442,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,2675,0,29,29,null,0,0,0
+1796243461968,48442,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-13,,false,,2675,0,29,29,null,0,0,0
+1796243461968,48442,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-13,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462848,47561,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,2675,0,27,27,null,0,0,0
+1796243462848,47561,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-20,,false,,2675,0,27,27,null,0,0,0
+1796243462849,47560,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-20,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243461987,48421,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,2675,0,26,26,null,0,0,0
+1796243461987,48421,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-14,,false,,2675,0,26,26,null,0,0,0
+1796243461988,48420,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-14,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462007,48401,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,2675,0,25,25,null,0,0,0
+1796243462007,48401,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-15,,false,,2675,0,25,25,null,0,0,0
+1796243462007,48401,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-15,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464288,46118,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-50,,false,,2675,0,24,24,null,0,0,0
+1796243464288,46118,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-50,,false,,2675,0,24,24,null,0,0,0
+1796243464288,46118,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-50,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462468,47944,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,2675,0,23,23,null,0,0,0
+1796243462468,47944,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-38,,false,,2675,0,23,23,null,0,0,0
+1796243462468,47944,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-38,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463937,46471,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-46,,false,,2675,0,23,23,null,0,0,0
+1796243463937,46471,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-46,,false,,2675,0,23,23,null,0,0,0
+1796243463938,46470,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-46,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243464288,46125,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,2675,0,21,21,null,0,0,0
+1796243464288,46125,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-29,,false,,2675,0,21,21,null,0,0,0
+1796243464288,46125,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-29,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461788,48627,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,2675,0,21,21,null,0,0,0
+1796243461788,48627,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-4,,false,,2675,0,21,21,null,0,0,0
+1796243461788,48627,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-4,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243463343,47069,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,2675,0,21,21,null,0,0,0
+1796243463343,47069,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-17,,false,,2675,0,21,21,null,0,0,0
+1796243463343,47069,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-17,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461847,48560,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,2675,0,18,18,null,0,0,0
+1796243461847,48560,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-7,,false,,2675,0,18,18,null,0,0,0
+1796243461848,48559,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-7,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243463937,46475,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-44,,false,,2675,0,17,17,null,0,0,0
+1796243463937,46475,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-44,,false,,2675,0,17,17,null,0,0,0
+1796243463938,46474,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-44,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462067,48344,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,2675,0,16,16,null,0,0,0
+1796243462067,48344,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-18,,false,,2675,0,16,16,null,0,0,0
+1796243462068,48343,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-18,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462268,48147,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,2675,0,15,15,null,0,0,0
+1796243462268,48147,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-28,,false,,2675,0,15,15,null,0,0,0
+1796243462268,48147,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-28,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463149,47264,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,2675,0,15,15,null,0,0,0
+1796243463149,47264,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-21,,false,,2675,0,15,15,null,0,0,0
+1796243463149,47264,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-21,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462848,47559,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,2675,0,13,13,null,0,0,0
+1796243462848,47559,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-27,,false,,2675,0,13,13,null,0,0,0
+1796243462849,47558,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-27,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243463042,47371,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,2675,0,12,12,null,0,0,0
+1796243463042,47371,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-30,,false,,2675,0,12,12,null,0,0,0
+1796243463042,47371,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-30,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463621,46785,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,2675,0,11,11,null,0,0,0
+1796243463621,46785,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-40,,false,,2675,0,11,11,null,0,0,0
+1796243463622,46784,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-40,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463149,47266,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,2675,0,11,11,null,0,0,0
+1796243463149,47266,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-33,,false,,2675,0,11,11,null,0,0,0
+1796243463149,47266,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-33,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461907,48504,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,2675,0,9,9,null,0,0,0
+1796243461907,48504,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-10,,false,,2675,0,9,9,null,0,0,0
+1796243461908,48503,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-10,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243462347,48067,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,2675,0,8,8,null,0,0,0
+1796243462347,48067,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-32,,false,,2675,0,8,8,null,0,0,0
+1796243462347,48067,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-32,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463621,46786,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,2675,0,8,8,null,0,0,0
+1796243463621,46786,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-39,,false,,2675,0,8,8,null,0,0,0
+1796243463622,46785,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-39,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461888,48518,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,2675,0,8,8,null,0,0,0
+1796243461888,48518,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-9,,false,,2675,0,8,8,null,0,0,0
+1796243461889,48517,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-9,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,0
+1796243462668,47744,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-48,,false,,2675,0,7,7,null,0,0,0
+1796243462668,47744,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-48,,false,,2675,0,7,7,null,0,0,0
+1796243462668,47744,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-48,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243462603,47812,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,2675,0,4,4,null,0,0,0
+1796243462603,47812,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-19,,false,,2675,0,4,4,null,0,0,0
+1796243462603,47812,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-19,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243461947,48463,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,2675,0,4,4,null,0,0,0
+1796243461947,48463,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-12,,false,,2675,0,4,4,null,0,0,0
+1796243461947,48463,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-12,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463937,46475,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,2675,0,3,3,null,0,0,0
+1796243463937,46475,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-25,,false,,2675,0,3,3,null,0,0,0
+1796243463938,46474,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-25,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
+1796243463621,46788,UC03_SearchProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-41,,false,,2675,0,3,3,null,0,0,0
+1796243463621,46788,01_AddProduct,Non HTTP response code: java.net.SocketException,,TG_SearchProductAndAddToCart 2-41,,false,,2675,0,3,3,null,0,0,0
+1796243463622,46787,01_AddProduct-67,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,TG_SearchProductAndAddToCart 2-41,text,false,Test failed: text expected to contain /Login Successful/,2675,0,50,75,http://192.168.1.64:8081//accountservice/ws/AccountLoginRequest,0,0,1
